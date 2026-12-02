@@ -1,4 +1,5 @@
-// The Examples project's settings (aegis.project_file): the input map the gameplay scene's scripts read.
+// The Examples project's settings (aegis.project_file): the input map the gameplay scene's scripts read, and its
+// collision layers: the gameplay scene's Ball passes through its Ghost.
 {
   "input": {
     "actions": {
@@ -20,5 +21,9 @@
       ]
     },
     "deadZone": 0.15
+  },
+  "physics": {
+    "layers": ["Ball", "Ghost"],
+    "ignore": [["Ball", "Ghost"]]
   }
 }

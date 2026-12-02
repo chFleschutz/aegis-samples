@@ -13,6 +13,7 @@
     "ContactSound": 1,
     "DirectionalLight": 1,
     "DynamicTag": 1,
+    "Launcher": 1,
     "MainCamera": 1,
     "MeshRenderer": 1,
     "Oscillator": 1,
@@ -439,6 +440,162 @@
           "location": [-0.3, 4.5, 0.5],
           "rotation": [0, 0, 0, 1],
           "scale": [0.5, 0.5, 0.5]
+        }
+      }
+    },
+    {
+      "id": "c1d9e84a27f05b36",
+      "name": "Ball",
+      "children": [],
+      "components": {
+        "Collider": {
+          "shape": "Sphere",
+          "halfExtents": [1, 1, 1],
+          "radius": 0.5,
+          "halfHeight": 0.5,
+          "mesh": null,
+          "offset": [0, 0, 0],
+          "sensor": false,
+          "layer": "Ball"
+        },
+        "MeshRenderer": {
+          "mesh": "e1e0b82b31021f11",
+          "material": "da8afe6c2c394909"
+        },
+        "RigidBody": {
+          "motionType": "Dynamic",
+          "mass": 1,
+          "friction": 0.5,
+          "restitution": 0,
+          "linearDamping": 0.5,
+          "angularDamping": 0.5,
+          "gravityFactor": 1
+        },
+        "Transform": {
+          "location": [-8, 4, 0.5],
+          "rotation": [0, 0, 0, 1],
+          "scale": [1, 1, 1]
+        }
+      },
+      "scripts": [
+        {
+          "Launcher": {
+            "launchSeconds": 2,
+            "impulse": [8, 0, 0]
+          }
+        }
+      ]
+    },
+    {
+      "id": "c2a7f13b95e84d60",
+      "name": "Goal Zone",
+      "children": [],
+      "components": {
+        "Collider": {
+          "shape": "Box",
+          "halfExtents": [1, 1, 1],
+          "radius": 0.5,
+          "halfHeight": 0.5,
+          "mesh": null,
+          "offset": [0, 0, 0],
+          "sensor": true,
+          "layer": ""
+        },
+        "MeshRenderer": {
+          "mesh": "1f57e55da564f514",
+          "material": "582b34fc4b536cd3"
+        },
+        "Transform": {
+          "location": [-3.5, 4, 0.75],
+          "rotation": [0, 0, 0, 1],
+          "scale": [0.5, 1, 0.75]
+        }
+      }
+    },
+    {
+      "id": "c3f6b20d48a9e175",
+      "name": "Ghost",
+      "children": [],
+      "components": {
+        "Collider": {
+          "shape": "Box",
+          "halfExtents": [1, 1, 1],
+          "radius": 0.5,
+          "halfHeight": 0.5,
+          "mesh": null,
+          "offset": [0, 0, 0],
+          "sensor": false,
+          "layer": "Ghost"
+        },
+        "MeshRenderer": {
+          "mesh": "1f57e55da564f514",
+          "material": "0d47203ca48af3de"
+        },
+        "Transform": {
+          "location": [-5.5, 4, 0.75],
+          "rotation": [0, 0, 0, 1],
+          "scale": [0.25, 1, 0.75]
+        }
+      }
+    },
+    {
+      "id": "c4b85e1f603d7a29",
+      "name": "Mesh Floor",
+      "children": [],
+      "components": {
+        "Collider": {
+          "shape": "Mesh",
+          "halfExtents": [1, 1, 1],
+          "radius": 0.5,
+          "halfHeight": 0.5,
+          "mesh": "b78e76b4e631a8af",
+          "offset": [0, 0, 0],
+          "sensor": false,
+          "layer": ""
+        },
+        "MeshRenderer": {
+          "mesh": "b78e76b4e631a8af",
+          "material": "ef9b76c1df6fd914"
+        },
+        "Transform": {
+          "location": [7.5, -7.5, 1],
+          "rotation": [0, 0, 0, 1],
+          "scale": [0.3, 0.3, 1]
+        }
+      }
+    },
+    {
+      "id": "c5e0a97d31b6f482",
+      "name": "Vase",
+      "children": [],
+      "components": {
+        "Collider": {
+          "shape": "Convex",
+          "halfExtents": [1, 1, 1],
+          "radius": 0.5,
+          "halfHeight": 0.5,
+          "mesh": "9ca525792956f31e",
+          "offset": [0, 0, 0],
+          "sensor": false,
+          "layer": ""
+        },
+        "MeshRenderer": {
+          "mesh": "9ca525792956f31e",
+          "material": "60d74f2e68ca9922"
+        },
+        "RigidBody": {
+          "motionType": "Dynamic",
+          "mass": 1,
+          "friction": 0.5,
+          "restitution": 0,
+          "linearDamping": 0.05,
+          "angularDamping": 0.05,
+          "gravityFactor": 1
+        },
+        "Transform": {
+          "location": [7.5, -7.5, 1.5],
+          "rotation": [0, 0, 0, 1],
+          "scale": [3, 3, 3]
         }
       }
     }
