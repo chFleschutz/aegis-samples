@@ -4,14 +4,17 @@
   "version": 1,
   "types": {
     "AmbientLight": 1,
+    "AudioSource": 1,
     "Camera": 1,
     "ColorChanger": 1,
+    "Collider": 1,
     "DirectionalLight": 1,
     "DynamicTag": 1,
     "LightPulse": 1,
     "MainCamera": 1,
     "MeshRenderer": 1,
     "PointLight": 1,
+    "RigidBody": 1,
     "Rotator": 1,
     "SceneInstance": 1,
     "Sky": 1,
@@ -215,6 +218,143 @@
           }
         }
       ]
+    },
+    {
+      "id": "e084561026375eff",
+      "name": "Floor Collider",
+      "children": [],
+      "components": {
+        "Collider": {
+          "shape": "Box",
+          "halfExtents": [1, 1, 1],
+          "radius": 0.5,
+          "halfHeight": 0.5,
+          "offset": [0, 0, 0]
+        },
+        "Transform": {
+          "location": [0, 0, -0.5],
+          "rotation": [0, 0, 0, 1],
+          "scale": [14, 6, 0.5]
+        }
+      }
+    },
+    {
+      "id": "e23758efb9e6d57c",
+      "name": "Box 1",
+      "children": [],
+      "components": {
+        "Collider": {
+          "shape": "Box",
+          "halfExtents": [1, 1, 1],
+          "radius": 0.5,
+          "halfHeight": 0.5,
+          "offset": [0, 0, 0]
+        },
+        "MeshRenderer": {
+          "mesh": "1f57e55da564f514",
+          "material": "aaf8f137063fc103"
+        },
+        "RigidBody": {
+          "motionType": "Dynamic",
+          "mass": 1,
+          "friction": 0.5,
+          "restitution": 0,
+          "linearDamping": 0.05,
+          "angularDamping": 0.05,
+          "gravityFactor": 1
+        },
+        "Transform": {
+          "location": [0, 1.55, 1.5],
+          "rotation": [0, 0, 0, 1],
+          "scale": [0.3, 0.3, 0.3]
+        }
+      }
+    },
+    {
+      "id": "e688c3dce9ffb66c",
+      "name": "Box 2",
+      "children": [],
+      "components": {
+        "Collider": {
+          "shape": "Box",
+          "halfExtents": [1, 1, 1],
+          "radius": 0.5,
+          "halfHeight": 0.5,
+          "offset": [0, 0, 0]
+        },
+        "MeshRenderer": {
+          "mesh": "1f57e55da564f514",
+          "material": "aaf8f137063fc103"
+        },
+        "RigidBody": {
+          "motionType": "Dynamic",
+          "mass": 1,
+          "friction": 0.5,
+          "restitution": 0,
+          "linearDamping": 0.05,
+          "angularDamping": 0.05,
+          "gravityFactor": 1
+        },
+        "Transform": {
+          "location": [0, -1.4, 2.5],
+          "rotation": [0.14048, 0, 0.14048, 0.980067],
+          "scale": [0.3, 0.3, 0.3]
+        }
+      }
+    },
+    {
+      "id": "efef7026d546dc53",
+      "name": "Box 3",
+      "children": [],
+      "components": {
+        "Collider": {
+          "shape": "Box",
+          "halfExtents": [1, 1, 1],
+          "radius": 0.5,
+          "halfHeight": 0.5,
+          "offset": [0, 0, 0]
+        },
+        "MeshRenderer": {
+          "mesh": "1f57e55da564f514",
+          "material": "aaf8f137063fc103"
+        },
+        "RigidBody": {
+          "motionType": "Dynamic",
+          "mass": 1,
+          "friction": 0.5,
+          "restitution": 0,
+          "linearDamping": 0.05,
+          "angularDamping": 0.05,
+          "gravityFactor": 1
+        },
+        "Transform": {
+          "location": [0.9, 1.5, 3.5],
+          "rotation": [0.275362, 0, 0.275362, 0.921061],
+          "scale": [0.3, 0.3, 0.3]
+        }
+      }
+    },
+    {
+      "id": "f62b635bb47703a5",
+      "name": "Hum",
+      "children": [],
+      "components": {
+        "AudioSource": {
+          "clip": "ef02d3e6e83754b3",
+          "volume": 1,
+          "pitch": 1,
+          "loop": true,
+          "playOnBegin": true,
+          "spatial": true,
+          "minDistance": 2,
+          "maxDistance": 50
+        },
+        "Transform": {
+          "location": [0, 0, 1],
+          "rotation": [0, 0, 0, 1],
+          "scale": [1, 1, 1]
+        }
+      }
     }
   ]
 }
