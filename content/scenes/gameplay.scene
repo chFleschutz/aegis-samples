@@ -598,6 +598,28 @@
           "scale": [3, 3, 3]
         }
       }
+    },
+    {
+      "id": "a62bf9e7508640bf",
+      "name": "Ambient Hum",
+      "children": [],
+      "components": {
+        "AudioSource": {
+          "clip": "ef02d3e6e83754b3",
+          "volume": 1,
+          "pitch": 1,
+          "loop": true,
+          "playOnBegin": true,
+          "spatial": false,
+          "minDistance": 2,
+          "maxDistance": 50
+        },
+        "Transform": {
+          "location": [0, 0, 0],
+          "rotation": [0, 0, 0, 1],
+          "scale": [1, 1, 1]
+        }
+      }
     }
   ]
 }
