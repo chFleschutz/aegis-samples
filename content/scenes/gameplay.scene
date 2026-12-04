@@ -10,6 +10,7 @@
     "CharacterController": 1,
     "CharacterInput": 1,
     "Collider": 1,
+    "ContactMover": 1,
     "ContactSound": 1,
     "DirectionalLight": 1,
     "DynamicTag": 1,
@@ -509,6 +510,30 @@
           "location": [-3.5, 4, 0.75],
           "rotation": [0, 0, 0, 1],
           "scale": [0.5, 1, 0.75]
+        }
+      },
+      "scripts": [
+        {
+          "ContactMover": {
+            "target": "c6d1f08a2b3e4957",
+            "offset": [0, 0, 2]
+          }
+        }
+      ]
+    },
+    {
+      "id": "c6d1f08a2b3e4957",
+      "name": "Gate",
+      "children": [],
+      "components": {
+        "MeshRenderer": {
+          "mesh": "1f57e55da564f514",
+          "material": "5cf610380bba503e"
+        },
+        "Transform": {
+          "location": [-3.5, 5.5, 0.5],
+          "rotation": [0, 0, 0, 1],
+          "scale": [0.5, 0.25, 0.5]
         }
       }
     },
