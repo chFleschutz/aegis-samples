@@ -1,0 +1,311 @@
+{
+  "type": "Scene",
+  "id": "e3b7d2c91a4f0658",
+  "version": 1,
+  "types": {
+    "AmbientLight": 1,
+    "Camera": 1,
+    "MainCamera": 1,
+    "MeshRenderer": 1,
+    "PointLight": 1,
+    "Transform": 1
+  },
+  "entities": [
+    {
+      "id": "c67a27b06b17aeb7",
+      "name": "Camera",
+      "children": [],
+      "components": {
+        "Camera": {
+          "fov": 1.5707964,
+          "near": 0.1,
+          "far": 100
+        },
+        "MainCamera": {},
+        "Transform": {
+          "location": [-3.5, -3.5, 2.0],
+          "rotation": [-0.0965717, 0.0400013, -0.3805871, 0.9188184],
+          "scale": [1, 1, 1]
+        }
+      }
+    },
+    {
+      "id": "740973ae9be6ca3a",
+      "name": "Ambient Light",
+      "children": [],
+      "components": {
+        "AmbientLight": {
+          "color": [1, 1, 1],
+          "intensity": 0.05
+        },
+        "Transform": {
+          "location": [0, 0, 0],
+          "rotation": [0, 0, 0, 1],
+          "scale": [1, 1, 1]
+        }
+      }
+    },
+    {
+      "id": "8bff5d5721cd840c",
+      "name": "Floor",
+      "children": [],
+      "components": {
+        "MeshRenderer": {
+          "mesh": "1f57e55da564f514",
+          "material": "aaf8f137063fc103"
+        },
+        "Transform": {
+          "location": [0, 0, -0.1],
+          "rotation": [0, 0, 0, 1],
+          "scale": [4.2, 4.2, 0.1]
+        }
+      }
+    },
+    {
+      "id": "64b42e55df088d73",
+      "name": "Ceiling",
+      "children": [],
+      "components": {
+        "MeshRenderer": {
+          "mesh": "1f57e55da564f514",
+          "material": "aaf8f137063fc103"
+        },
+        "Transform": {
+          "location": [0, 0, 4.1],
+          "rotation": [0, 0, 0, 1],
+          "scale": [4.2, 4.2, 0.1]
+        }
+      }
+    },
+    {
+      "id": "facab65f0feffae9",
+      "name": "Wall +X",
+      "children": [],
+      "components": {
+        "MeshRenderer": {
+          "mesh": "1f57e55da564f514",
+          "material": "aaf8f137063fc103"
+        },
+        "Transform": {
+          "location": [4.1, 0, 2],
+          "rotation": [0, 0, 0, 1],
+          "scale": [0.1, 4.2, 2.2]
+        }
+      }
+    },
+    {
+      "id": "9527dc9a4dc1e36e",
+      "name": "Wall -X",
+      "children": [],
+      "components": {
+        "MeshRenderer": {
+          "mesh": "1f57e55da564f514",
+          "material": "aaf8f137063fc103"
+        },
+        "Transform": {
+          "location": [-4.1, 0, 2],
+          "rotation": [0, 0, 0, 1],
+          "scale": [0.1, 4.2, 2.2]
+        }
+      }
+    },
+    {
+      "id": "f4c2fd80f01d267e",
+      "name": "Wall +Y",
+      "children": [],
+      "components": {
+        "MeshRenderer": {
+          "mesh": "1f57e55da564f514",
+          "material": "aaf8f137063fc103"
+        },
+        "Transform": {
+          "location": [0, 4.1, 2],
+          "rotation": [0, 0, 0, 1],
+          "scale": [4.2, 0.1, 2.2]
+        }
+      }
+    },
+    {
+      "id": "f8cfba6e4022c333",
+      "name": "Wall -Y",
+      "children": [],
+      "components": {
+        "MeshRenderer": {
+          "mesh": "1f57e55da564f514",
+          "material": "aaf8f137063fc103"
+        },
+        "Transform": {
+          "location": [0, -4.1, 2],
+          "rotation": [0, 0, 0, 1],
+          "scale": [4.2, 0.1, 2.2]
+        }
+      }
+    },
+    {
+      "id": "db1ebbfcd1b308ee",
+      "name": "Caster +X",
+      "children": [],
+      "components": {
+        "MeshRenderer": {
+          "mesh": "1f57e55da564f514",
+          "material": "aaf8f137063fc103"
+        },
+        "Transform": {
+          "location": [1.5, 0.5, 1.5],
+          "rotation": [0, 0, 0, 1],
+          "scale": [0.2, 0.2, 0.2]
+        }
+      }
+    },
+    {
+      "id": "416b7b32492d471d",
+      "name": "Caster -X",
+      "children": [],
+      "components": {
+        "MeshRenderer": {
+          "mesh": "1f57e55da564f514",
+          "material": "aaf8f137063fc103"
+        },
+        "Transform": {
+          "location": [-0.5, 0.5, 0.9],
+          "rotation": [0, 0, 0, 1],
+          "scale": [0.15, 0.15, 0.15]
+        }
+      }
+    },
+    {
+      "id": "b2594c529ebedce0",
+      "name": "Caster +Y",
+      "children": [],
+      "components": {
+        "MeshRenderer": {
+          "mesh": "e1e0b82b31021f11",
+          "material": "b9d2835842a689a6"
+        },
+        "Transform": {
+          "location": [0.5, 1.5, 1.5],
+          "rotation": [0, 0, 0, 1],
+          "scale": [0.2, 0.2, 0.2]
+        }
+      }
+    },
+    {
+      "id": "aad577990a5948a1",
+      "name": "Caster -Y",
+      "children": [],
+      "components": {
+        "MeshRenderer": {
+          "mesh": "1f57e55da564f514",
+          "material": "aaf8f137063fc103"
+        },
+        "Transform": {
+          "location": [0.5, -0.5, 0.9],
+          "rotation": [0, 0, 0, 1],
+          "scale": [0.15, 0.15, 0.15]
+        }
+      }
+    },
+    {
+      "id": "b54461b0792b45ff",
+      "name": "Caster +Z",
+      "children": [],
+      "components": {
+        "MeshRenderer": {
+          "mesh": "1f57e55da564f514",
+          "material": "aaf8f137063fc103"
+        },
+        "Transform": {
+          "location": [0.5, 0.5, 2.5],
+          "rotation": [0, 0, 0, 1],
+          "scale": [0.3, 0.3, 0.05]
+        }
+      }
+    },
+    {
+      "id": "8400488501827457",
+      "name": "Caster -Z",
+      "children": [],
+      "components": {
+        "MeshRenderer": {
+          "mesh": "e1e0b82b31021f11",
+          "material": "b9d2835842a689a6"
+        },
+        "Transform": {
+          "location": [0.5, 0.5, 0.7],
+          "rotation": [0, 0, 0, 1],
+          "scale": [0.2, 0.2, 0.2]
+        }
+      }
+    },
+    {
+      "id": "f78f18423cf2963c",
+      "name": "Pillar",
+      "children": [],
+      "components": {
+        "MeshRenderer": {
+          "mesh": "1f57e55da564f514",
+          "material": "aaf8f137063fc103"
+        },
+        "Transform": {
+          "location": [1.7, 1.7, 1.0],
+          "rotation": [0, 0, 0, 1],
+          "scale": [0.12, 0.12, 1.0]
+        }
+      }
+    },
+    {
+      "id": "279be7242c38ed26",
+      "name": "Point Light",
+      "children": [],
+      "components": {
+        "PointLight": {
+          "color": [1, 0.85, 0.7],
+          "intensity": 40,
+          "range": 12,
+          "castsShadows": true
+        },
+        "Transform": {
+          "location": [0.5, 0.5, 1.5],
+          "rotation": [0, 0, 0, 1],
+          "scale": [1, 1, 1]
+        }
+      }
+    },
+    {
+      "id": "07a269850f91345c",
+      "name": "Point Light 2",
+      "children": [],
+      "components": {
+        "PointLight": {
+          "color": [0.3, 0.5, 1],
+          "intensity": 8,
+          "range": 6,
+          "castsShadows": true
+        },
+        "Transform": {
+          "location": [-2.5, 2.8, 3.2],
+          "rotation": [0, 0, 0, 1],
+          "scale": [1, 1, 1]
+        }
+      }
+    },
+    {
+      "id": "74081cdd20b84ea6",
+      "name": "Point Light 3",
+      "children": [],
+      "components": {
+        "PointLight": {
+          "color": [1, 0.3, 0.3],
+          "intensity": 8,
+          "range": 6,
+          "castsShadows": true
+        },
+        "Transform": {
+          "location": [3.0, 3.0, 3.5],
+          "rotation": [0, 0, 0, 1],
+          "scale": [1, 1, 1]
+        }
+      }
+    }
+  ]
+}
