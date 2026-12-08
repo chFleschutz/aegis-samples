@@ -1,0 +1,52 @@
+{
+  "type": "UiDocument",
+  "id": "59d09d1593d5bb16",
+  "version": 1,
+  "types": {
+    "Box": 1,
+    "Control": 1,
+    "Label": 1
+  },
+  "root": {
+    "id": "a95ed2c3ea801959",
+    "name": "Root",
+    "type": "Control",
+    "fields": {
+      "anchorRight": 1,
+      "anchorBottom": 1,
+      "mouseFilter": "Ignore"
+    },
+    "children": [
+      {
+        "id": "e3e0f02829394fd6",
+        "name": "Banner",
+        "type": "Box",
+        "fields": {
+          "anchorLeft": 1,
+          "anchorTop": 1,
+          "anchorRight": 1,
+          "anchorBottom": 1,
+          "offsetLeft": -608,
+          "offsetTop": -248,
+          "offsetRight": -48,
+          "offsetBottom": -48
+        },
+        "children": [
+          {
+            "id": "f32fd2a6c8364559",
+            "name": "Message",
+            "type": "Label",
+            "fields": {
+              "offsetLeft": 32,
+              "offsetTop": 48,
+              "offsetRight": 528,
+              "offsetBottom": 152,
+              "text": "The other document",
+              "fontSize": 48
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

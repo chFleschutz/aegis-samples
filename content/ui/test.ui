@@ -1,0 +1,74 @@
+{
+  "type": "UiDocument",
+  "id": "321213ae5df6b89a",
+  "version": 1,
+  "types": {
+    "Box": 1,
+    "Button": 1,
+    "Control": 1,
+    "Label": 1
+  },
+  "root": {
+    "id": "cf91f20151327034",
+    "name": "Root",
+    "type": "Control",
+    "fields": {
+      "anchorRight": 1,
+      "anchorBottom": 1,
+      "mouseFilter": "Ignore"
+    },
+    "children": [
+      {
+        "id": "c62cb5f46b31890f",
+        "name": "Panel",
+        "type": "Box",
+        "fields": {
+          "offsetLeft": 48,
+          "offsetTop": 48,
+          "offsetRight": 608,
+          "offsetBottom": 408
+        },
+        "children": [
+          {
+            "id": "18d52258f214d631",
+            "name": "Title",
+            "type": "Label",
+            "fields": {
+              "offsetLeft": 32,
+              "offsetTop": 24,
+              "offsetRight": 528,
+              "offsetBottom": 104,
+              "text": "Aegis UI",
+              "fontSize": 56
+            }
+          },
+          {
+            "id": "cd26484b2b36f556",
+            "name": "Press",
+            "type": "Button",
+            "fields": {
+              "offsetLeft": 32,
+              "offsetTop": 144,
+              "offsetRight": 288,
+              "offsetBottom": 224,
+              "text": "Press"
+            }
+          },
+          {
+            "id": "d197e2e48a93a557",
+            "name": "Count",
+            "type": "Label",
+            "fields": {
+              "offsetLeft": 32,
+              "offsetTop": 256,
+              "offsetRight": 528,
+              "offsetBottom": 320,
+              "text": "Pressed 0 times",
+              "fontSize": 32
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
