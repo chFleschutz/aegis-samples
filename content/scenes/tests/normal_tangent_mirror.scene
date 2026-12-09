@@ -1,0 +1,111 @@
+{
+  "type": "Scene",
+  "id": "4d8f982c25e80a47",
+  "version": 1,
+  "types": {
+    "AmbientLight": 1,
+    "Camera": 1,
+    "DirectionalLight": 1,
+    "MainCamera": 1,
+    "SceneInstance": 1,
+    "Sky": 1,
+    "Transform": 1
+  },
+  "entities": [
+    {
+      "id": "debae085bfdb7b3c",
+      "name": "Main Camera",
+      "children": [],
+      "components": {
+        "Camera": {
+          "fov": 1.0471976,
+          "near": 0.1,
+          "far": 100
+        },
+        "MainCamera": {},
+        "Transform": {
+          "location": [0, -4, 0],
+          "rotation": [0, 0, 0, 1],
+          "scale": [1, 1, 1]
+        }
+      }
+    },
+    {
+      "id": "6200b8fc21ffa001",
+      "name": "NormalTangentMirrorTest",
+      "children": [],
+      "components": {
+        "SceneInstance": {
+          "scene": "d0c8f7cf800a201c"
+        },
+        "Transform": {
+          "location": [-1.55, 0, 0],
+          "rotation": [0, 0, 0, 1],
+          "scale": [1, 1, 1]
+        }
+      }
+    },
+    {
+      "id": "07a90aa6b4a9cdc1",
+      "name": "NormalTangentMirrorTest Mirrored",
+      "children": [],
+      "components": {
+        "SceneInstance": {
+          "scene": "d0c8f7cf800a201c"
+        },
+        "Transform": {
+          "location": [1.55, 0, 0],
+          "rotation": [0, 0, 0, 1],
+          "scale": [-1, 1, 1]
+        }
+      }
+    },
+    {
+      "id": "7aa9edecd9799fe4",
+      "name": "Skybox",
+      "children": [],
+      "components": {
+        "Sky": {
+          "environment": "09e80a13cdf16414"
+        },
+        "Transform": {
+          "location": [0, 0, 0],
+          "rotation": [0, 0, 0, 1],
+          "scale": [1, 1, 1]
+        }
+      }
+    },
+    {
+      "id": "d6dde03cbb4cd80e",
+      "name": "Directional Light",
+      "children": [],
+      "components": {
+        "DirectionalLight": {
+          "color": [1, 1, 1],
+          "intensity": 1
+        },
+        "Transform": {
+          "location": [0, 0, 0],
+          "rotation": [0.6890923, 0, 0.5742436, 0.4420364],
+          "scale": [1, 1, 1]
+        }
+      }
+    },
+    {
+      "id": "3b1c5e0f9a7d2468",
+      "name": "Ambient Light",
+      "children": [],
+      "components": {
+        "AmbientLight": {
+          "color": [1, 1, 1],
+          "intensity": 0.3
+        },
+        "Transform": {
+          "location": [0, 0, 0],
+          "rotation": [0, 0, 0, 1],
+          "scale": [1, 1, 1]
+        }
+      }
+    }
+  ]
+}

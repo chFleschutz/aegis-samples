@@ -1,0 +1,17 @@
+{
+  "id": "d0c8f7cf800a201c",
+  "importer": "model",
+  "importerVersion": 1,
+  "settings": {
+    "upAxis": "Y",
+    "handedness": "Right",
+    "scale": 1,
+    "strictNames": false
+  },
+  "subAssets": {
+    "Entity/#root": "f52751f2a1a8c4ba",
+    "Entity/NormalTangentTest_low": "b4bc546e1c67032a",
+    "Material/Material": "2904442da8674bc7",
+    "StaticMesh/NormalTangentTest_low/0": "168d9e73f1c95549"
+  }
+}
