@@ -7,6 +7,7 @@
     "Camera": 1,
     "DirectionalLight": 1,
     "MainCamera": 1,
+    "PressCounter": 1,
     "SceneInstance": 1,
     "Sky": 1,
     "Transform": 1,
@@ -48,7 +49,15 @@
           "visible": true,
           "modal": false
         }
-      }
+      },
+      "scripts": [
+        {
+          "PressCounter": {
+            "button": "Panel/Press",
+            "label": "Panel/Count"
+          }
+        }
+      ]
     },
     {
       "id": "6d2f8b0c4e1a3957",
