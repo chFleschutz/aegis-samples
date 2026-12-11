@@ -1,0 +1,179 @@
+{
+  "type": "Theme",
+  "id": "237d0449e0ae1aa6",
+  "version": 1,
+  "types": {
+    "Backdrop": {
+      "base": "Box",
+      "normal": {
+        "styleBoxes": {
+          "panel": {
+            "kind": "flat",
+            "fillColor": [0, 0, 0, 0.55]
+          }
+        }
+      }
+    },
+    "Box": {
+      "normal": {
+        "styleBoxes": {
+          "panel": {
+            "kind": "flat",
+            "fillColor": [0.01, 0.012, 0.02, 0.9],
+            "cornerRadius": [16, 16, 16, 16],
+            "borderWidth": 3,
+            "borderColor": [1, 0.35, 0.05, 1],
+            "shadowColor": [0, 0, 0, 0.6],
+            "shadowSize": 24,
+            "shadowOffset": [0, 8]
+          }
+        }
+      }
+    },
+    "Button": {
+      "normal": {
+        "colors": {
+          "fontColor": [1, 1, 1, 1]
+        },
+        "fontSize": 40,
+        "styleBoxes": {
+          "focus": {
+            "kind": "flat",
+            "fillColor": [0, 0, 0, 0],
+            "cornerRadius": [10, 10, 10, 10],
+            "borderWidth": 4,
+            "borderColor": [1, 0.8, 0.3, 1]
+          },
+          "hover": {
+            "kind": "flat",
+            "fillColor": [1, 0.45, 0.1, 1],
+            "cornerRadius": [10, 10, 10, 10],
+            "contentMargins": [24, 12, 24, 12]
+          },
+          "normal": {
+            "kind": "flat",
+            "fillColor": [0.8, 0.25, 0.03, 1],
+            "cornerRadius": [10, 10, 10, 10],
+            "contentMargins": [24, 12, 24, 12]
+          },
+          "pressed": {
+            "kind": "flat",
+            "fillColor": [0.45, 0.12, 0.01, 1],
+            "cornerRadius": [10, 10, 10, 10],
+            "contentMargins": [24, 12, 24, 12]
+          }
+        }
+      }
+    },
+    "CheckBox": {
+      "normal": {
+        "colors": {
+          "fontColor": [0.9, 0.9, 0.9, 1]
+        },
+        "constants": {
+          "checkSize": 36,
+          "separation": 20
+        },
+        "fontSize": 36,
+        "styleBoxes": {
+          "checked": {
+            "kind": "flat",
+            "fillColor": [1, 0.35, 0.05, 1],
+            "cornerRadius": [6, 6, 6, 6]
+          },
+          "focus": {
+            "kind": "flat",
+            "fillColor": [0, 0, 0, 0],
+            "cornerRadius": [8, 8, 8, 8],
+            "borderWidth": 4,
+            "borderColor": [1, 0.8, 0.3, 1]
+          },
+          "unchecked": {
+            "kind": "flat",
+            "fillColor": [0.01, 0.012, 0.02, 1],
+            "cornerRadius": [6, 6, 6, 6],
+            "borderWidth": 3,
+            "borderColor": [0.6, 0.6, 0.6, 1]
+          }
+        }
+      }
+    },
+    "Label": {
+      "normal": {
+        "colors": {
+          "fontColor": [1, 1, 1, 1],
+          "fontOutlineColor": [0, 0, 0, 0.9]
+        },
+        "constants": {
+          "outlineSize": 2
+        },
+        "fontSize": 36
+      }
+    },
+    "ProgressBar": {
+      "normal": {
+        "styleBoxes": {
+          "background": {
+            "kind": "flat",
+            "fillColor": [0.01, 0.012, 0.02, 0.8],
+            "cornerRadius": [8, 8, 8, 8],
+            "borderWidth": 2,
+            "borderColor": [1, 1, 1, 0.3]
+          },
+          "fill": {
+            "kind": "flat",
+            "fillColor": [1, 0.35, 0.05, 1],
+            "cornerRadius": [8, 8, 8, 8]
+          }
+        }
+      }
+    },
+    "Slider": {
+      "normal": {
+        "constants": {
+          "grabberSize": 40,
+          "trackHeight": 10
+        },
+        "styleBoxes": {
+          "focus": {
+            "kind": "flat",
+            "fillColor": [0, 0, 0, 0],
+            "cornerRadius": [8, 8, 8, 8],
+            "borderWidth": 4,
+            "borderColor": [1, 0.8, 0.3, 1]
+          },
+          "grabber": {
+            "kind": "flat",
+            "fillColor": [1, 1, 1, 1],
+            "cornerRadius": [20, 20, 20, 20]
+          },
+          "grabberArea": {
+            "kind": "flat",
+            "fillColor": [1, 0.35, 0.05, 1],
+            "cornerRadius": [5, 5, 5, 5]
+          },
+          "slider": {
+            "kind": "flat",
+            "fillColor": [0.2, 0.2, 0.22, 1],
+            "cornerRadius": [5, 5, 5, 5]
+          }
+        }
+      },
+      "hover": {
+        "styleBoxes": {
+          "grabber": {
+            "kind": "flat",
+            "fillColor": [1, 0.8, 0.3, 1],
+            "cornerRadius": [20, 20, 20, 20]
+          }
+        }
+      }
+    },
+    "TitleLabel": {
+      "base": "Label",
+      "normal": {
+        "fontSize": 72
+      }
+    }
+  }
+}

@@ -1,9 +1,10 @@
-// The Examples project's settings (aegis.project_file): the input map the gameplay scene's scripts read, and its
-// collision layers: the gameplay scene's Ball passes through its Ghost.
+// The Examples project's settings (aegis.project_file): the input map the gameplay scene's scripts read (Pause opens its
+// pause menu), and its collision layers: the gameplay scene's Ball passes through its Ghost.
 {
   "input": {
     "actions": {
       "Jump": ["Space", "GamepadA"],
+      "Pause": ["Escape"],
       "Spawn": ["E", "GamepadX"]
     },
     "axes": {

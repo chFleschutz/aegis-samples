@@ -1,0 +1,94 @@
+{
+  "type": "UiDocument",
+  "id": "b1f1cbf5ac844615",
+  "version": 1,
+  "types": {
+    "Control": 1,
+    "Label": 1,
+    "ProgressBar": 1,
+    "TextureRect": 1
+  },
+  "root": {
+    "id": "568c38c2d89b135a",
+    "name": "Root",
+    "type": "Control",
+    "fields": {
+      "anchorRight": 1,
+      "anchorBottom": 1,
+      "mouseFilter": "Ignore",
+      "theme": "237d0449e0ae1aa6"
+    },
+    "children": [
+      {
+        "id": "ffba33a49c75020f",
+        "name": "Hud",
+        "type": "Control",
+        "fields": {
+          "anchorRight": 1,
+          "anchorBottom": 1,
+          "offsetLeft": 48,
+          "offsetTop": 40,
+          "offsetRight": -48,
+          "offsetBottom": -40
+        },
+        "children": [
+          {
+            "id": "63162997192bfd35",
+            "name": "Score",
+            "type": "Label",
+            "fields": {
+              "offsetRight": 640,
+              "offsetBottom": 80,
+              "text": "Score: 0",
+              "fontSize": 64
+            }
+          },
+          {
+            "id": "d2e953bdf8a8b91a",
+            "name": "Icon",
+            "type": "TextureRect",
+            "fields": {
+              "anchorLeft": 1,
+              "anchorRight": 1,
+              "offsetLeft": -96,
+              "offsetBottom": 96,
+              "texture": "8b760e847992378a",
+              "stretch": "KeepAspect",
+              "tint": [1, 0.35, 0.05, 1]
+            }
+          },
+          {
+            "id": "f94076c05edeafee",
+            "name": "Progress",
+            "type": "ProgressBar",
+            "fields": {
+              "anchorTop": 1,
+              "anchorBottom": 1,
+              "offsetTop": -32,
+              "offsetRight": 560,
+              "minimum": 0,
+              "maximum": 10,
+              "value": 0
+            }
+          },
+          {
+            "id": "f792e121a59329e8",
+            "name": "Hint",
+            "type": "Label",
+            "fields": {
+              "anchorLeft": 1,
+              "anchorTop": 1,
+              "anchorRight": 1,
+              "anchorBottom": 1,
+              "offsetLeft": -860,
+              "offsetTop": -56,
+              "text": "WASD to walk, E for a crate, Esc to pause",
+              "horizontalTextAlign": "End",
+              "verticalTextAlign": "Bottom"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

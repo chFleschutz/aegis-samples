@@ -1,0 +1,121 @@
+{
+  "type": "UiDocument",
+  "id": "c38eedb7f08bb025",
+  "version": 1,
+  "types": {
+    "Box": 1,
+    "Button": 1,
+    "CheckBox": 1,
+    "Column": 1,
+    "Control": 1,
+    "Label": 1,
+    "Slider": 1
+  },
+  "root": {
+    "id": "e778c1eeb611575e",
+    "name": "Root",
+    "type": "Control",
+    "fields": {
+      "anchorRight": 1,
+      "anchorBottom": 1,
+      "mouseFilter": "Ignore",
+      "theme": "237d0449e0ae1aa6"
+    },
+    "children": [
+      {
+        "id": "132a17e890f87328",
+        "name": "Backdrop",
+        "type": "Box",
+        "fields": {
+          "anchorRight": 1,
+          "anchorBottom": 1,
+          "mouseFilter": "Stop",
+          "themeVariation": "Backdrop"
+        }
+      },
+      {
+        "id": "b099e15904bfa0fb",
+        "name": "Menu",
+        "type": "Box",
+        "fields": {
+          "anchorLeft": 0.5,
+          "anchorTop": 0.5,
+          "anchorRight": 0.5,
+          "anchorBottom": 0.5,
+          "offsetLeft": -320,
+          "offsetTop": -260,
+          "offsetRight": 320,
+          "offsetBottom": 260,
+          "mouseFilter": "Stop"
+        },
+        "children": [
+          {
+            "id": "08be0db387becade",
+            "name": "Items",
+            "type": "Column",
+            "fields": {
+              "anchorRight": 1,
+              "anchorBottom": 1,
+              "offsetLeft": 56,
+              "offsetTop": 40,
+              "offsetRight": -56,
+              "offsetBottom": -40,
+              "separation": 28
+            },
+            "children": [
+              {
+                "id": "1a864870c383b0f2",
+                "name": "Title",
+                "type": "Label",
+                "fields": {
+                  "themeVariation": "TitleLabel",
+                  "text": "Paused",
+                  "horizontalTextAlign": "Center"
+                }
+              },
+              {
+                "id": "327acc6b7ec9b3c0",
+                "name": "Resume",
+                "type": "Button",
+                "fields": {
+                  "customMinimumSize": [0, 88],
+                  "text": "Resume"
+                }
+              },
+              {
+                "id": "31791a6227dbe703",
+                "name": "ShowHint",
+                "type": "CheckBox",
+                "fields": {
+                  "customMinimumSize": [0, 56],
+                  "text": "Show hint",
+                  "checked": true
+                }
+              },
+              {
+                "id": "b64370110d2b948c",
+                "name": "SpeedLabel",
+                "type": "Label",
+                "fields": {
+                  "text": "Time scale on resume"
+                }
+              },
+              {
+                "id": "1469185ec4a45e6e",
+                "name": "TimeScale",
+                "type": "Slider",
+                "fields": {
+                  "customMinimumSize": [0, 48],
+                  "minimum": 0.1,
+                  "maximum": 1,
+                  "step": 0.1,
+                  "value": 1
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

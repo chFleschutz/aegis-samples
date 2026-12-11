@@ -14,13 +14,17 @@
     "ContactSound": 1,
     "DirectionalLight": 1,
     "DynamicTag": 1,
+    "LaunchTimer": 1,
     "Launcher": 1,
     "MainCamera": 1,
     "MeshRenderer": 1,
     "Oscillator": 1,
+    "PauseMenu": 1,
     "RigidBody": 1,
+    "ScoreCounter": 1,
     "Sky": 1,
-    "Transform": 1
+    "Transform": 1,
+    "UiCanvas": 1
   },
   "entities": [
     {
@@ -645,6 +649,75 @@
           "scale": [1, 1, 1]
         }
       }
+    },
+    {
+      "id": "0942a4035f2ee98a",
+      "name": "HUD",
+      "children": [],
+      "components": {
+        "Transform": {
+          "location": [0, 0, 0],
+          "rotation": [0, 0, 0, 1],
+          "scale": [1, 1, 1]
+        },
+        "UiCanvas": {
+          "document": "b1f1cbf5ac844615",
+          "sortOrder": 0,
+          "scaleMode": "ReferenceResolution",
+          "referenceResolution": [1920, 1080],
+          "match": 0.5,
+          "visible": true,
+          "modal": false
+        }
+      },
+      "scripts": [
+        {
+          "ScoreCounter": {
+            "ball": "c1d9e84a27f05b36",
+            "goal": "c2a7f13b95e84d60",
+            "label": "Hud/Score"
+          }
+        },
+        {
+          "LaunchTimer": {
+            "bar": "Hud/Progress",
+            "launchSeconds": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "6267a6409d7d8a24",
+      "name": "Pause Menu",
+      "children": [],
+      "components": {
+        "Transform": {
+          "location": [0, 0, 0],
+          "rotation": [0, 0, 0, 1],
+          "scale": [1, 1, 1]
+        },
+        "UiCanvas": {
+          "document": "c38eedb7f08bb025",
+          "sortOrder": 1,
+          "scaleMode": "ReferenceResolution",
+          "referenceResolution": [1920, 1080],
+          "match": 0.5,
+          "visible": false,
+          "modal": true
+        }
+      },
+      "scripts": [
+        {
+          "PauseMenu": {
+            "action": "Pause",
+            "hud": "0942a4035f2ee98a",
+            "hint": "Hud/Hint",
+            "resume": "Menu/Items/Resume",
+            "showHint": "Menu/Items/ShowHint",
+            "timeScale": "Menu/Items/TimeScale"
+          }
+        }
+      ]
     }
   ]
 }
