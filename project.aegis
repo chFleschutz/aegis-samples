@@ -1,6 +1,10 @@
-// The Examples project's settings (aegis.project_file): the input map the gameplay scene's scripts read (Pause opens its
-// pause menu), and its collision layers: the gameplay scene's Ball passes through its Ghost.
+// The Examples project's settings (aegis.project_file): its name, version and icon (the window's title and icon, and on
+// Windows Examples.exe's icon and version), the input map the gameplay scene's scripts read (Pause opens its pause
+// menu), and its collision layers: the gameplay scene's Ball passes through its Ghost.
 {
+  "name": "Aegis Examples",
+  "version": "0.1.0",
+  "icon": "ui/icon.png",
   "input": {
     "actions": {
       "Jump": ["Space", "GamepadA"],
