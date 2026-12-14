@@ -1,0 +1,213 @@
+{
+  "type": "Scene",
+  "id": "ba470c3f38273d46",
+  "version": 1,
+  "types": {
+    "AmbientLight": 1,
+    "Animator": 1,
+    "Camera": 1,
+    "DirectionalLight": 1,
+    "DynamicTag": 1,
+    "JointAttachment": 1,
+    "KinematicMovementController": 1,
+    "MainCamera": 1,
+    "MeshRenderer": 1,
+    "Pose": 1,
+    "SceneInstance": 1,
+    "SkinnedMeshRenderer": 1,
+    "Sky": 1,
+    "Transform": 1
+  },
+  "entities": [
+    {
+      "id": "1ada4a220ee25222",
+      "name": "fox",
+      "children": [],
+      "components": {
+        "SkinnedMeshRenderer": {
+          "mesh": "1d1f535706f76af1",
+          "material": "ffa60e814daf9a34",
+          "pose": "4cdc657b47d0b0e5"
+        },
+        "Transform": {
+          "location": [0, 0, 0],
+          "rotation": [0, 0, 0, 1],
+          "scale": [1, 1, 1]
+        }
+      }
+    },
+    {
+      "id": "1ce77b2149b54ac2",
+      "name": "BoxAnimated",
+      "children": [],
+      "components": {
+        "Animator": {
+          "clip": "496a82db7731b25e",
+          "speed": 1,
+          "loop": true,
+          "playOnBegin": true
+        },
+        "SceneInstance": {
+          "scene": "196ffcc8bb467b23"
+        },
+        "Transform": {
+          "location": [-2, 1.5, 0],
+          "rotation": [0, 0, 0, 1],
+          "scale": [0.5, 0.5, 0.5]
+        }
+      }
+    },
+    {
+      "id": "2a9d17bad8691bef",
+      "name": "Ground",
+      "children": [],
+      "components": {
+        "MeshRenderer": {
+          "mesh": "b78e76b4e631a8af",
+          "material": "aa59a60926ef9ae9"
+        },
+        "Transform": {
+          "location": [0, 0, 0],
+          "rotation": [0, 0, 0, 1],
+          "scale": [1, 1, 1]
+        }
+      }
+    },
+    {
+      "id": "32711f5fe7787c81",
+      "name": "Ambient Light",
+      "children": [],
+      "components": {
+        "AmbientLight": {
+          "color": [1, 1, 1],
+          "intensity": 0.1
+        },
+        "Transform": {
+          "location": [0, 0, 0],
+          "rotation": [0, 0, 0, 1],
+          "scale": [1, 1, 1]
+        }
+      }
+    },
+    {
+      "id": "399285bf921fcc56",
+      "name": "Hat",
+      "children": [],
+      "components": {
+        "JointAttachment": {
+          "joint": "b_Head_05",
+          "translation": [3, 13, 0],
+          "rotation": [-0.70710677, 0, 0, 0.70710677],
+          "scale": [28, 28, 28]
+        },
+        "MeshRenderer": {
+          "mesh": "ab02c2bc5c8d96f5",
+          "material": "5cf610380bba503e"
+        },
+        "Transform": {
+          "location": [0, 0, 0],
+          "rotation": [0, 0, 0, 1],
+          "scale": [1, 1, 1]
+        }
+      }
+    },
+    {
+      "id": "4afea8ea56309d59",
+      "name": "Directional Light",
+      "children": [],
+      "components": {
+        "DirectionalLight": {
+          "color": [1, 1, 1],
+          "intensity": 1
+        },
+        "Transform": {
+          "location": [0, 0, 0],
+          "rotation": [0.46193975, 0.19134173, 0.3314136, 0.8001031],
+          "scale": [1, 1, 1]
+        }
+      }
+    },
+    {
+      "id": "4cdc657b47d0b0e5",
+      "name": "root",
+      "children": [
+        "399285bf921fcc56"
+      ],
+      "components": {
+        "Pose": {
+          "skeleton": "35e129819b99264f"
+        },
+        "Transform": {
+          "location": [0, 0, 0],
+          "rotation": [0, 0, 0, 1],
+          "scale": [1, 1, 1]
+        }
+      }
+    },
+    {
+      "id": "5c509febb1344040",
+      "name": "Skybox",
+      "children": [],
+      "components": {
+        "Sky": {
+          "environment": "09e80a13cdf16414"
+        },
+        "Transform": {
+          "location": [0, 0, 0],
+          "rotation": [0, 0, 0, 1],
+          "scale": [1, 1, 1]
+        }
+      }
+    },
+    {
+      "id": "601843ac8fe6130c",
+      "name": "Fox",
+      "children": [
+        "4cdc657b47d0b0e5",
+        "1ada4a220ee25222"
+      ],
+      "components": {
+        "Animator": {
+          "clip": "13f8e274af63faeb",
+          "speed": 1,
+          "loop": true,
+          "playOnBegin": true
+        },
+        "Transform": {
+          "location": [0, 0, 0],
+          "rotation": [0.5, 0.5, 0.5, 0.5],
+          "scale": [0.01, 0.01, 0.01]
+        }
+      }
+    },
+    {
+      "id": "79a878bc69131039",
+      "name": "Main Camera",
+      "children": [],
+      "components": {
+        "Camera": {
+          "fov": 1.0471976,
+          "near": 0.1,
+          "far": 1000
+        },
+        "DynamicTag": {},
+        "MainCamera": {},
+        "Transform": {
+          "location": [-0.5, -2.8, 1.0],
+          "rotation": [-0.08715574, 0, 0, 0.9961947],
+          "scale": [1, 1, 1]
+        }
+      },
+      "scripts": [
+        {
+          "KinematicMovementController": {
+            "moveSpeed": 5,
+            "lookSpeed": 1.5,
+            "mouseSensitivity": 0.004,
+            "mousePanSpeed": 0.02
+          }
+        }
+      ]
+    }
+  ]
+}

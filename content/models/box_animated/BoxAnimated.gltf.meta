@@ -1,0 +1,23 @@
+{
+  "id": "196ffcc8bb467b23",
+  "importer": "model",
+  "importerVersion": 1,
+  "settings": {
+    "upAxis": "Y",
+    "handedness": "Right",
+    "scale": 1,
+    "strictNames": false
+  },
+  "subAssets": {
+    "AnimationClip/#0": "496a82db7731b25e",
+    "Entity/#root": "6d851d720a5afdf4",
+    "Entity/Node_0": "cb271db44e551a25",
+    "Entity/Node_1": "c7116ff088d82987",
+    "Entity/Node_2": "eff212dd0b4c74f0",
+    "Entity/Node_3": "5d9980ffa7fb6790",
+    "Material/inner": "7feea6f7607aee62",
+    "Material/outer": "da72d36883175f81",
+    "StaticMesh/inner_box/0": "be010dbaabe7e62d",
+    "StaticMesh/outer_box/0": "e20897ac62ee4f95"
+  }
+}
