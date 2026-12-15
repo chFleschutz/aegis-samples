@@ -6,6 +6,7 @@
     "AmbientLight": 1,
     "Animator": 1,
     "Camera": 1,
+    "ClipToggle": 1,
     "DirectionalLight": 1,
     "DynamicTag": 1,
     "JointAttachment": 1,
@@ -178,7 +179,16 @@
           "rotation": [0.5, 0.5, 0.5, 0.5],
           "scale": [0.01, 0.01, 0.01]
         }
-      }
+      },
+      "scripts": [
+        {
+          "ClipToggle": {
+            "first": "13f8e274af63faeb",
+            "second": "b529faafe250a26b",
+            "fadeSeconds": 0.3
+          }
+        }
+      ]
     },
     {
       "id": "79a878bc69131039",
