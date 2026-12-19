@@ -13,30 +13,11 @@
     "KinematicMovementController": 1,
     "MainCamera": 1,
     "MeshRenderer": 1,
-    "Pose": 1,
     "SceneInstance": 1,
-    "SkinnedMeshRenderer": 1,
     "Sky": 1,
     "Transform": 1
   },
   "entities": [
-    {
-      "id": "1ada4a220ee25222",
-      "name": "fox",
-      "children": [],
-      "components": {
-        "SkinnedMeshRenderer": {
-          "mesh": "1d1f535706f76af1",
-          "material": "ffa60e814daf9a34",
-          "pose": "4cdc657b47d0b0e5"
-        },
-        "Transform": {
-          "location": [0, 0, 0],
-          "rotation": [0, 0, 0, 1],
-          "scale": [1, 1, 1]
-        }
-      }
-    },
     {
       "id": "1ce77b2149b54ac2",
       "name": "BoxAnimated",
@@ -129,23 +110,6 @@
       }
     },
     {
-      "id": "4cdc657b47d0b0e5",
-      "name": "root",
-      "children": [
-        "399285bf921fcc56"
-      ],
-      "components": {
-        "Pose": {
-          "skeleton": "35e129819b99264f"
-        },
-        "Transform": {
-          "location": [0, 0, 0],
-          "rotation": [0, 0, 0, 1],
-          "scale": [1, 1, 1]
-        }
-      }
-    },
-    {
       "id": "5c509febb1344040",
       "name": "Skybox",
       "children": [],
@@ -164,8 +128,7 @@
       "id": "601843ac8fe6130c",
       "name": "Fox",
       "children": [
-        "4cdc657b47d0b0e5",
-        "1ada4a220ee25222"
+        "399285bf921fcc56"
       ],
       "components": {
         "Animator": {
@@ -174,9 +137,12 @@
           "loop": true,
           "playOnBegin": true
         },
+        "SceneInstance": {
+          "scene": "6266418f409a3a1d"
+        },
         "Transform": {
           "location": [0, 0, 0],
-          "rotation": [0.5, 0.5, 0.5, 0.5],
+          "rotation": [0, 0, 0.70710677, 0.70710677],
           "scale": [0.01, 0.01, 0.01]
         }
       },
