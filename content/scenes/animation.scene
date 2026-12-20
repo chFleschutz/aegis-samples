@@ -77,10 +77,11 @@
       "children": [],
       "components": {
         "JointAttachment": {
-          "joint": "b_Head_05",
-          "translation": [3, 13, 0],
-          "rotation": [-0.70710677, 0, 0, 0.70710677],
-          "scale": [28, 28, 28]
+          "joint": "",
+          "socket": "Hat",
+          "translation": [0, 0, 0],
+          "rotation": [0, 0, 0, 1],
+          "scale": [1, 1, 1]
         },
         "MeshRenderer": {
           "mesh": "ab02c2bc5c8d96f5",
