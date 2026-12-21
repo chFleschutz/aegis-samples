@@ -1,0 +1,186 @@
+{
+  "type": "Scene",
+  "id": "3e308cb606487f26",
+  "version": 1,
+  "types": {
+    "AmbientLight": 1,
+    "Camera": 1,
+    "DirectionalLight": 1,
+    "DynamicTag": 1,
+    "HeightFog": 1,
+    "KinematicMovementController": 1,
+    "MainCamera": 1,
+    "PostProcess": 1,
+    "PostProcessVolume": 1,
+    "SceneInstance": 1,
+    "Sky": 1,
+    "Transform": 1
+  },
+  "entities": [
+    {
+      "id": "a1e4a9e316953bda",
+      "name": "Main Camera",
+      "children": [],
+      "components": {
+        "Camera": {
+          "fov": 1.0471976,
+          "near": 0.1,
+          "far": 1000
+        },
+        "DynamicTag": {},
+        "MainCamera": {},
+        "Transform": {
+          "location": [-7, -1, 1.7],
+          "rotation": [0.0604109, -0.0348782, -0.498782, 0.8639158],
+          "scale": [1, 1, 1]
+        }
+      },
+      "scripts": [
+        {
+          "KinematicMovementController": {
+            "moveSpeed": 5,
+            "lookSpeed": 1.5,
+            "mouseSensitivity": 0.004,
+            "mousePanSpeed": 0.02
+          }
+        }
+      ]
+    },
+    {
+      "id": "2d794505d07ab34c",
+      "name": "Sponza",
+      "children": [],
+      "components": {
+        "SceneInstance": {
+          "scene": "859799251f7dda7a"
+        },
+        "Transform": {
+          "location": [0, 0, 0],
+          "rotation": [0, 0, 0, 1],
+          "scale": [1, 1, 1]
+        }
+      }
+    },
+    {
+      "id": "46c4486449154b40",
+      "name": "Skybox",
+      "children": [],
+      "components": {
+        "Sky": {
+          "environment": "09e80a13cdf16414"
+        },
+        "Transform": {
+          "location": [0, 0, 0],
+          "rotation": [0, 0, 0, 1],
+          "scale": [1, 1, 1]
+        }
+      }
+    },
+    {
+      "id": "d53bf4f98660537a",
+      "name": "Directional Light",
+      "children": [],
+      "components": {
+        "DirectionalLight": {
+          "color": [1, 0.85, 0.7],
+          "intensity": 3
+        },
+        "Transform": {
+          "location": [0, 0, 0],
+          "rotation": [0.0551701, -0.0261377, -0.4273481, 0.9020237],
+          "scale": [1, 1, 1]
+        }
+      }
+    },
+    {
+      "id": "1a5ccfb2ff2f6faa",
+      "name": "Ambient Light",
+      "children": [],
+      "components": {
+        "AmbientLight": {
+          "color": [1, 1, 1],
+          "intensity": 0.5
+        },
+        "Transform": {
+          "location": [0, 0, 0],
+          "rotation": [0, 0, 0, 1],
+          "scale": [1, 1, 1]
+        }
+      }
+    },
+    {
+      "id": "e34f913198ad2a79",
+      "name": "Height Fog",
+      "children": [],
+      "components": {
+        "HeightFog": {
+          "color": [0.22, 0.25, 0.3],
+          "density": 0.02,
+          "heightFalloff": 0.7,
+          "startDistance": 0,
+          "maxOpacity": 1,
+          "sunColor": [1, 0.8, 0.55],
+          "sunIntensity": 3,
+          "sunExponent": 8
+        },
+        "Transform": {
+          "location": [0, 0, 0],
+          "rotation": [0, 0, 0, 1],
+          "scale": [1, 1, 1]
+        }
+      }
+    },
+    {
+      "id": "5ff6a18ae1adebe0",
+      "name": "Scene Look",
+      "children": [],
+      "components": {
+        "PostProcess": {
+          "exposureMode": "Auto",
+          "exposureCompensation": 0,
+          "temperature": 5600,
+          "colorLut": "e16c1aa30b365d0f",
+          "colorLutIntensity": 0.4,
+          "vignetteIntensity": 0.3,
+          "vignetteSmoothness": 0.5
+        },
+        "PostProcessVolume": {
+          "unbounded": true,
+          "priority": 0,
+          "blendDistance": 0
+        },
+        "Transform": {
+          "location": [0, 0, 0],
+          "rotation": [0, 0, 0, 1],
+          "scale": [1, 1, 1]
+        }
+      }
+    },
+    {
+      "id": "291b33f7fa0f1386",
+      "name": "Arcade Look",
+      "children": [],
+      "components": {
+        "PostProcess": {
+          "exposureMode": "Auto",
+          "exposureCompensation": 0.4,
+          "temperature": 7500,
+          "contrast": 0.9,
+          "saturation": 0.9,
+          "vignetteIntensity": 0.3,
+          "vignetteSmoothness": 0.5
+        },
+        "PostProcessVolume": {
+          "unbounded": false,
+          "priority": 1,
+          "blendDistance": 2
+        },
+        "Transform": {
+          "location": [1, 3.5, 2.2],
+          "rotation": [0, 0, 0, 1],
+          "scale": [21, 3, 4.4]
+        }
+      }
+    }
+  ]
+}
