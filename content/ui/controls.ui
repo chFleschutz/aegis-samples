@@ -1,0 +1,1414 @@
+{
+  "type": "UiDocument",
+  "id": "784423dd7d6beda5",
+  "version": 1,
+  "types": {
+    "Box": 1,
+    "CheckBox": 1,
+    "Column": 1,
+    "Control": 1,
+    "ItemList": 1,
+    "Label": 1,
+    "LineEdit": 1,
+    "OptionButton": 1,
+    "Row": 1,
+    "ScrollContainer": 1,
+    "Slider": 1
+  },
+  "root": {
+    "id": "69e8e5e4a4162780",
+    "name": "Root",
+    "type": "Control",
+    "fields": {
+      "anchorRight": 1,
+      "anchorBottom": 1,
+      "mouseFilter": "Ignore"
+    },
+    "children": [
+      {
+        "id": "413cd314b0c34c83",
+        "name": "Settings",
+        "type": "Box",
+        "fields": {
+          "offsetLeft": 24,
+          "offsetTop": 24,
+          "offsetRight": 464,
+          "offsetBottom": 696
+        },
+        "children": [
+          {
+            "id": "f8c1e6a69c71ca50",
+            "name": "Title",
+            "type": "Label",
+            "fields": {
+              "offsetLeft": 20,
+              "offsetTop": 12,
+              "offsetRight": 420,
+              "offsetBottom": 52,
+              "text": "Settings",
+              "fontSize": 28
+            }
+          },
+          {
+            "id": "69b4abf84e724b72",
+            "name": "Scroll",
+            "type": "ScrollContainer",
+            "fields": {
+              "anchorRight": 1,
+              "anchorBottom": 1,
+              "offsetLeft": 16,
+              "offsetTop": 60,
+              "offsetRight": -16,
+              "offsetBottom": -16,
+              "horizontalScrollMode": "Disabled"
+            },
+            "children": [
+              {
+                "id": "c58fafb767a7d5a6",
+                "name": "Rows",
+                "type": "Column",
+                "fields": {
+                  "separation": 6
+                },
+                "children": [
+                  {
+                    "id": "ba0d60bb1568796b",
+                    "name": "Row01",
+                    "type": "Row",
+                    "fields": {
+                      "customMinimumSize": [0, 36],
+                      "separation": 12
+                    },
+                    "children": [
+                      {
+                        "id": "420251d833722518",
+                        "name": "Label",
+                        "type": "Label",
+                        "fields": {
+                          "text": "Setting 01 (toggle)",
+                          "horizontalExpand": true,
+                          "verticalAlign": "Center"
+                        }
+                      },
+                      {
+                        "id": "76f4fbb416a5acfd",
+                        "name": "Value",
+                        "type": "CheckBox",
+                        "fields": {
+                          "text": "On",
+                          "checked": true,
+                          "verticalAlign": "Center"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "id": "013b301487d7ff6a",
+                    "name": "Row02",
+                    "type": "Row",
+                    "fields": {
+                      "customMinimumSize": [0, 36],
+                      "separation": 12
+                    },
+                    "children": [
+                      {
+                        "id": "1d430d7c73a68824",
+                        "name": "Label",
+                        "type": "Label",
+                        "fields": {
+                          "text": "Setting 02 (amount)",
+                          "horizontalExpand": true,
+                          "verticalAlign": "Center"
+                        }
+                      },
+                      {
+                        "id": "4b66e8b4cad68c4f",
+                        "name": "Value",
+                        "type": "Slider",
+                        "fields": {
+                          "customMinimumSize": [160, 24],
+                          "verticalAlign": "Center",
+                          "value": 7
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "id": "6549ee466e661ac7",
+                    "name": "Row03",
+                    "type": "Row",
+                    "fields": {
+                      "customMinimumSize": [0, 36],
+                      "separation": 12
+                    },
+                    "children": [
+                      {
+                        "id": "70206c2508d771c1",
+                        "name": "Label",
+                        "type": "Label",
+                        "fields": {
+                          "text": "Setting 03 (text)",
+                          "horizontalExpand": true,
+                          "verticalAlign": "Center"
+                        }
+                      },
+                      {
+                        "id": "f46100e0dad87fe1",
+                        "name": "Value",
+                        "type": "LineEdit",
+                        "fields": {
+                          "customMinimumSize": [160, 0],
+                          "verticalAlign": "Center",
+                          "text": "Value 3"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "id": "293de0568b3e2b83",
+                    "name": "Row04",
+                    "type": "Row",
+                    "fields": {
+                      "customMinimumSize": [0, 36],
+                      "separation": 12
+                    },
+                    "children": [
+                      {
+                        "id": "e160c80dbcd3901c",
+                        "name": "Label",
+                        "type": "Label",
+                        "fields": {
+                          "text": "Setting 04 (toggle)",
+                          "horizontalExpand": true,
+                          "verticalAlign": "Center"
+                        }
+                      },
+                      {
+                        "id": "d54caa8b85f53e33",
+                        "name": "Value",
+                        "type": "CheckBox",
+                        "fields": {
+                          "text": "On",
+                          "checked": false,
+                          "verticalAlign": "Center"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "id": "e9af9a3013422225",
+                    "name": "Row05",
+                    "type": "Row",
+                    "fields": {
+                      "customMinimumSize": [0, 36],
+                      "separation": 12
+                    },
+                    "children": [
+                      {
+                        "id": "cecb840c94507ec1",
+                        "name": "Label",
+                        "type": "Label",
+                        "fields": {
+                          "text": "Setting 05 (amount)",
+                          "horizontalExpand": true,
+                          "verticalAlign": "Center"
+                        }
+                      },
+                      {
+                        "id": "bfb571974b9d2f6f",
+                        "name": "Value",
+                        "type": "Slider",
+                        "fields": {
+                          "customMinimumSize": [160, 24],
+                          "verticalAlign": "Center",
+                          "value": 28
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "id": "c4bf0a31f230c907",
+                    "name": "Row06",
+                    "type": "Row",
+                    "fields": {
+                      "customMinimumSize": [0, 36],
+                      "separation": 12
+                    },
+                    "children": [
+                      {
+                        "id": "57fbcc84709f46a0",
+                        "name": "Label",
+                        "type": "Label",
+                        "fields": {
+                          "text": "Setting 06 (text)",
+                          "horizontalExpand": true,
+                          "verticalAlign": "Center"
+                        }
+                      },
+                      {
+                        "id": "084e469d847c9a43",
+                        "name": "Value",
+                        "type": "LineEdit",
+                        "fields": {
+                          "customMinimumSize": [160, 0],
+                          "verticalAlign": "Center",
+                          "text": "Value 6"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "id": "2f4b6c6ae443de40",
+                    "name": "Row07",
+                    "type": "Row",
+                    "fields": {
+                      "customMinimumSize": [0, 36],
+                      "separation": 12
+                    },
+                    "children": [
+                      {
+                        "id": "8866d792ef98712c",
+                        "name": "Label",
+                        "type": "Label",
+                        "fields": {
+                          "text": "Setting 07 (toggle)",
+                          "horizontalExpand": true,
+                          "verticalAlign": "Center"
+                        }
+                      },
+                      {
+                        "id": "d86a48a62eef69f5",
+                        "name": "Value",
+                        "type": "CheckBox",
+                        "fields": {
+                          "text": "On",
+                          "checked": true,
+                          "verticalAlign": "Center"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "id": "808b80a1f3184cc4",
+                    "name": "Row08",
+                    "type": "Row",
+                    "fields": {
+                      "customMinimumSize": [0, 36],
+                      "separation": 12
+                    },
+                    "children": [
+                      {
+                        "id": "c602eef2dcf744da",
+                        "name": "Label",
+                        "type": "Label",
+                        "fields": {
+                          "text": "Setting 08 (amount)",
+                          "horizontalExpand": true,
+                          "verticalAlign": "Center"
+                        }
+                      },
+                      {
+                        "id": "e61df0975c9de283",
+                        "name": "Value",
+                        "type": "Slider",
+                        "fields": {
+                          "customMinimumSize": [160, 24],
+                          "verticalAlign": "Center",
+                          "value": 49
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "id": "e2f501f98bb8a24b",
+                    "name": "Row09",
+                    "type": "Row",
+                    "fields": {
+                      "customMinimumSize": [0, 36],
+                      "separation": 12
+                    },
+                    "children": [
+                      {
+                        "id": "22d1569b773b8544",
+                        "name": "Label",
+                        "type": "Label",
+                        "fields": {
+                          "text": "Setting 09 (text)",
+                          "horizontalExpand": true,
+                          "verticalAlign": "Center"
+                        }
+                      },
+                      {
+                        "id": "4d1fae2ad96f0fbb",
+                        "name": "Value",
+                        "type": "LineEdit",
+                        "fields": {
+                          "customMinimumSize": [160, 0],
+                          "verticalAlign": "Center",
+                          "text": "Value 9"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "id": "164955034a348d31",
+                    "name": "Row10",
+                    "type": "Row",
+                    "fields": {
+                      "customMinimumSize": [0, 36],
+                      "separation": 12
+                    },
+                    "children": [
+                      {
+                        "id": "f59047a4982a1479",
+                        "name": "Label",
+                        "type": "Label",
+                        "fields": {
+                          "text": "Setting 10 (toggle)",
+                          "horizontalExpand": true,
+                          "verticalAlign": "Center"
+                        }
+                      },
+                      {
+                        "id": "ab80e01e880376f8",
+                        "name": "Value",
+                        "type": "CheckBox",
+                        "fields": {
+                          "text": "On",
+                          "checked": false,
+                          "verticalAlign": "Center"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "id": "2720608b47b3f7f9",
+                    "name": "Row11",
+                    "type": "Row",
+                    "fields": {
+                      "customMinimumSize": [0, 36],
+                      "separation": 12
+                    },
+                    "children": [
+                      {
+                        "id": "6eb6ef164ba1c2ef",
+                        "name": "Label",
+                        "type": "Label",
+                        "fields": {
+                          "text": "Setting 11 (amount)",
+                          "horizontalExpand": true,
+                          "verticalAlign": "Center"
+                        }
+                      },
+                      {
+                        "id": "539bebceba6b79fb",
+                        "name": "Value",
+                        "type": "Slider",
+                        "fields": {
+                          "customMinimumSize": [160, 24],
+                          "verticalAlign": "Center",
+                          "value": 70
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "id": "556f9a330c467ec7",
+                    "name": "Row12",
+                    "type": "Row",
+                    "fields": {
+                      "customMinimumSize": [0, 36],
+                      "separation": 12
+                    },
+                    "children": [
+                      {
+                        "id": "f544b3f4d546b416",
+                        "name": "Label",
+                        "type": "Label",
+                        "fields": {
+                          "text": "Setting 12 (text)",
+                          "horizontalExpand": true,
+                          "verticalAlign": "Center"
+                        }
+                      },
+                      {
+                        "id": "2057e8a742cf56a5",
+                        "name": "Value",
+                        "type": "LineEdit",
+                        "fields": {
+                          "customMinimumSize": [160, 0],
+                          "verticalAlign": "Center",
+                          "text": "Value 12"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "id": "c9aad06b0308a174",
+                    "name": "Row13",
+                    "type": "Row",
+                    "fields": {
+                      "customMinimumSize": [0, 36],
+                      "separation": 12
+                    },
+                    "children": [
+                      {
+                        "id": "de0a6ef6f1664820",
+                        "name": "Label",
+                        "type": "Label",
+                        "fields": {
+                          "text": "Setting 13 (toggle)",
+                          "horizontalExpand": true,
+                          "verticalAlign": "Center"
+                        }
+                      },
+                      {
+                        "id": "4c0aebb68ed0c6be",
+                        "name": "Value",
+                        "type": "CheckBox",
+                        "fields": {
+                          "text": "On",
+                          "checked": true,
+                          "verticalAlign": "Center"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "id": "db7932b0c0b47e05",
+                    "name": "Row14",
+                    "type": "Row",
+                    "fields": {
+                      "customMinimumSize": [0, 36],
+                      "separation": 12
+                    },
+                    "children": [
+                      {
+                        "id": "b901c224a3757a65",
+                        "name": "Label",
+                        "type": "Label",
+                        "fields": {
+                          "text": "Setting 14 (amount)",
+                          "horizontalExpand": true,
+                          "verticalAlign": "Center"
+                        }
+                      },
+                      {
+                        "id": "c8c32f194c659da1",
+                        "name": "Value",
+                        "type": "Slider",
+                        "fields": {
+                          "customMinimumSize": [160, 24],
+                          "verticalAlign": "Center",
+                          "value": 91
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "id": "cd8bf86516568240",
+                    "name": "Row15",
+                    "type": "Row",
+                    "fields": {
+                      "customMinimumSize": [0, 36],
+                      "separation": 12
+                    },
+                    "children": [
+                      {
+                        "id": "1a27583fad43e590",
+                        "name": "Label",
+                        "type": "Label",
+                        "fields": {
+                          "text": "Setting 15 (text)",
+                          "horizontalExpand": true,
+                          "verticalAlign": "Center"
+                        }
+                      },
+                      {
+                        "id": "6e04ab100b5b8019",
+                        "name": "Value",
+                        "type": "LineEdit",
+                        "fields": {
+                          "customMinimumSize": [160, 0],
+                          "verticalAlign": "Center",
+                          "text": "Value 15"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "id": "99456b85d11dcc13",
+                    "name": "Row16",
+                    "type": "Row",
+                    "fields": {
+                      "customMinimumSize": [0, 36],
+                      "separation": 12
+                    },
+                    "children": [
+                      {
+                        "id": "761307dbc00484f7",
+                        "name": "Label",
+                        "type": "Label",
+                        "fields": {
+                          "text": "Setting 16 (toggle)",
+                          "horizontalExpand": true,
+                          "verticalAlign": "Center"
+                        }
+                      },
+                      {
+                        "id": "83e4b6bd7bf025bb",
+                        "name": "Value",
+                        "type": "CheckBox",
+                        "fields": {
+                          "text": "On",
+                          "checked": false,
+                          "verticalAlign": "Center"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "id": "eb1187a99e552d97",
+                    "name": "Row17",
+                    "type": "Row",
+                    "fields": {
+                      "customMinimumSize": [0, 36],
+                      "separation": 12
+                    },
+                    "children": [
+                      {
+                        "id": "9fc8a91c6a172019",
+                        "name": "Label",
+                        "type": "Label",
+                        "fields": {
+                          "text": "Setting 17 (amount)",
+                          "horizontalExpand": true,
+                          "verticalAlign": "Center"
+                        }
+                      },
+                      {
+                        "id": "6718633e98dcf281",
+                        "name": "Value",
+                        "type": "Slider",
+                        "fields": {
+                          "customMinimumSize": [160, 24],
+                          "verticalAlign": "Center",
+                          "value": 11
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "id": "71cf845073c52cd5",
+                    "name": "Row18",
+                    "type": "Row",
+                    "fields": {
+                      "customMinimumSize": [0, 36],
+                      "separation": 12
+                    },
+                    "children": [
+                      {
+                        "id": "0eaa01cf4a3407c1",
+                        "name": "Label",
+                        "type": "Label",
+                        "fields": {
+                          "text": "Setting 18 (text)",
+                          "horizontalExpand": true,
+                          "verticalAlign": "Center"
+                        }
+                      },
+                      {
+                        "id": "c2dc579752e0198c",
+                        "name": "Value",
+                        "type": "LineEdit",
+                        "fields": {
+                          "customMinimumSize": [160, 0],
+                          "verticalAlign": "Center",
+                          "text": "Value 18"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "id": "be759417a55d0719",
+                    "name": "Row19",
+                    "type": "Row",
+                    "fields": {
+                      "customMinimumSize": [0, 36],
+                      "separation": 12
+                    },
+                    "children": [
+                      {
+                        "id": "8b383083e793c804",
+                        "name": "Label",
+                        "type": "Label",
+                        "fields": {
+                          "text": "Setting 19 (toggle)",
+                          "horizontalExpand": true,
+                          "verticalAlign": "Center"
+                        }
+                      },
+                      {
+                        "id": "7c28a92c6750bf44",
+                        "name": "Value",
+                        "type": "CheckBox",
+                        "fields": {
+                          "text": "On",
+                          "checked": true,
+                          "verticalAlign": "Center"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "id": "fed8bc4f7db9968d",
+                    "name": "Row20",
+                    "type": "Row",
+                    "fields": {
+                      "customMinimumSize": [0, 36],
+                      "separation": 12
+                    },
+                    "children": [
+                      {
+                        "id": "c9e06c3e2992e9a8",
+                        "name": "Label",
+                        "type": "Label",
+                        "fields": {
+                          "text": "Setting 20 (amount)",
+                          "horizontalExpand": true,
+                          "verticalAlign": "Center"
+                        }
+                      },
+                      {
+                        "id": "a73a73709ac1f15a",
+                        "name": "Value",
+                        "type": "Slider",
+                        "fields": {
+                          "customMinimumSize": [160, 24],
+                          "verticalAlign": "Center",
+                          "value": 32
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "id": "692d9b35bfe145d0",
+                    "name": "Row21",
+                    "type": "Row",
+                    "fields": {
+                      "customMinimumSize": [0, 36],
+                      "separation": 12
+                    },
+                    "children": [
+                      {
+                        "id": "b816bd6b849dce5f",
+                        "name": "Label",
+                        "type": "Label",
+                        "fields": {
+                          "text": "Setting 21 (text)",
+                          "horizontalExpand": true,
+                          "verticalAlign": "Center"
+                        }
+                      },
+                      {
+                        "id": "d8e8fea3725f9d1b",
+                        "name": "Value",
+                        "type": "LineEdit",
+                        "fields": {
+                          "customMinimumSize": [160, 0],
+                          "verticalAlign": "Center",
+                          "text": "Value 21"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "id": "2dfb5d5897c4d411",
+                    "name": "Row22",
+                    "type": "Row",
+                    "fields": {
+                      "customMinimumSize": [0, 36],
+                      "separation": 12
+                    },
+                    "children": [
+                      {
+                        "id": "19ecb43a22fa00be",
+                        "name": "Label",
+                        "type": "Label",
+                        "fields": {
+                          "text": "Setting 22 (toggle)",
+                          "horizontalExpand": true,
+                          "verticalAlign": "Center"
+                        }
+                      },
+                      {
+                        "id": "6a59581949b60b45",
+                        "name": "Value",
+                        "type": "CheckBox",
+                        "fields": {
+                          "text": "On",
+                          "checked": false,
+                          "verticalAlign": "Center"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "id": "4c06ccddd3f47998",
+                    "name": "Row23",
+                    "type": "Row",
+                    "fields": {
+                      "customMinimumSize": [0, 36],
+                      "separation": 12
+                    },
+                    "children": [
+                      {
+                        "id": "bc3af49fbac151b7",
+                        "name": "Label",
+                        "type": "Label",
+                        "fields": {
+                          "text": "Setting 23 (amount)",
+                          "horizontalExpand": true,
+                          "verticalAlign": "Center"
+                        }
+                      },
+                      {
+                        "id": "63bddb7c8ea435ec",
+                        "name": "Value",
+                        "type": "Slider",
+                        "fields": {
+                          "customMinimumSize": [160, 24],
+                          "verticalAlign": "Center",
+                          "value": 53
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "id": "7e7f27dae90ff1b3",
+                    "name": "Row24",
+                    "type": "Row",
+                    "fields": {
+                      "customMinimumSize": [0, 36],
+                      "separation": 12
+                    },
+                    "children": [
+                      {
+                        "id": "d79faecea22595ee",
+                        "name": "Label",
+                        "type": "Label",
+                        "fields": {
+                          "text": "Setting 24 (text)",
+                          "horizontalExpand": true,
+                          "verticalAlign": "Center"
+                        }
+                      },
+                      {
+                        "id": "2aa203d2c34cbe52",
+                        "name": "Value",
+                        "type": "LineEdit",
+                        "fields": {
+                          "customMinimumSize": [160, 0],
+                          "verticalAlign": "Center",
+                          "text": "Value 24"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "id": "9af793594dc86073",
+                    "name": "Row25",
+                    "type": "Row",
+                    "fields": {
+                      "customMinimumSize": [0, 36],
+                      "separation": 12
+                    },
+                    "children": [
+                      {
+                        "id": "95ed0846f916848e",
+                        "name": "Label",
+                        "type": "Label",
+                        "fields": {
+                          "text": "Setting 25 (toggle)",
+                          "horizontalExpand": true,
+                          "verticalAlign": "Center"
+                        }
+                      },
+                      {
+                        "id": "d103e6b5fb1c54de",
+                        "name": "Value",
+                        "type": "CheckBox",
+                        "fields": {
+                          "text": "On",
+                          "checked": true,
+                          "verticalAlign": "Center"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "id": "9fe5cce397563f6e",
+                    "name": "Row26",
+                    "type": "Row",
+                    "fields": {
+                      "customMinimumSize": [0, 36],
+                      "separation": 12
+                    },
+                    "children": [
+                      {
+                        "id": "6b0f41e77b869e88",
+                        "name": "Label",
+                        "type": "Label",
+                        "fields": {
+                          "text": "Setting 26 (amount)",
+                          "horizontalExpand": true,
+                          "verticalAlign": "Center"
+                        }
+                      },
+                      {
+                        "id": "60c6b1bdd1b9ffb2",
+                        "name": "Value",
+                        "type": "Slider",
+                        "fields": {
+                          "customMinimumSize": [160, 24],
+                          "verticalAlign": "Center",
+                          "value": 74
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "id": "71ae18be9edb79ee",
+                    "name": "Row27",
+                    "type": "Row",
+                    "fields": {
+                      "customMinimumSize": [0, 36],
+                      "separation": 12
+                    },
+                    "children": [
+                      {
+                        "id": "ca68c58cb1c5e31a",
+                        "name": "Label",
+                        "type": "Label",
+                        "fields": {
+                          "text": "Setting 27 (text)",
+                          "horizontalExpand": true,
+                          "verticalAlign": "Center"
+                        }
+                      },
+                      {
+                        "id": "230d41f7a526cb89",
+                        "name": "Value",
+                        "type": "LineEdit",
+                        "fields": {
+                          "customMinimumSize": [160, 0],
+                          "verticalAlign": "Center",
+                          "text": "Value 27"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "id": "8774e80af88fb073",
+                    "name": "Row28",
+                    "type": "Row",
+                    "fields": {
+                      "customMinimumSize": [0, 36],
+                      "separation": 12
+                    },
+                    "children": [
+                      {
+                        "id": "1d36566d961f5ac1",
+                        "name": "Label",
+                        "type": "Label",
+                        "fields": {
+                          "text": "Setting 28 (toggle)",
+                          "horizontalExpand": true,
+                          "verticalAlign": "Center"
+                        }
+                      },
+                      {
+                        "id": "a66662bc68ec9214",
+                        "name": "Value",
+                        "type": "CheckBox",
+                        "fields": {
+                          "text": "On",
+                          "checked": false,
+                          "verticalAlign": "Center"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "id": "98d955ab2a06ca8c",
+                    "name": "Row29",
+                    "type": "Row",
+                    "fields": {
+                      "customMinimumSize": [0, 36],
+                      "separation": 12
+                    },
+                    "children": [
+                      {
+                        "id": "fb8c33988fc6bc72",
+                        "name": "Label",
+                        "type": "Label",
+                        "fields": {
+                          "text": "Setting 29 (amount)",
+                          "horizontalExpand": true,
+                          "verticalAlign": "Center"
+                        }
+                      },
+                      {
+                        "id": "f03f93809041d1d9",
+                        "name": "Value",
+                        "type": "Slider",
+                        "fields": {
+                          "customMinimumSize": [160, 24],
+                          "verticalAlign": "Center",
+                          "value": 95
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "id": "5a4e094d8075299c",
+                    "name": "Row30",
+                    "type": "Row",
+                    "fields": {
+                      "customMinimumSize": [0, 36],
+                      "separation": 12
+                    },
+                    "children": [
+                      {
+                        "id": "f09d0b51c6265997",
+                        "name": "Label",
+                        "type": "Label",
+                        "fields": {
+                          "text": "Setting 30 (text)",
+                          "horizontalExpand": true,
+                          "verticalAlign": "Center"
+                        }
+                      },
+                      {
+                        "id": "7f2ddbd8ae73b806",
+                        "name": "Value",
+                        "type": "LineEdit",
+                        "fields": {
+                          "customMinimumSize": [160, 0],
+                          "verticalAlign": "Center",
+                          "text": "Value 30"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "id": "0d127c603b839caa",
+                    "name": "Row31",
+                    "type": "Row",
+                    "fields": {
+                      "customMinimumSize": [0, 36],
+                      "separation": 12
+                    },
+                    "children": [
+                      {
+                        "id": "cea1e27d39d36c76",
+                        "name": "Label",
+                        "type": "Label",
+                        "fields": {
+                          "text": "Setting 31 (toggle)",
+                          "horizontalExpand": true,
+                          "verticalAlign": "Center"
+                        }
+                      },
+                      {
+                        "id": "1765869c2716bf47",
+                        "name": "Value",
+                        "type": "CheckBox",
+                        "fields": {
+                          "text": "On",
+                          "checked": true,
+                          "verticalAlign": "Center"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "id": "ff207b573db554ed",
+                    "name": "Row32",
+                    "type": "Row",
+                    "fields": {
+                      "customMinimumSize": [0, 36],
+                      "separation": 12
+                    },
+                    "children": [
+                      {
+                        "id": "5a82b7382deae415",
+                        "name": "Label",
+                        "type": "Label",
+                        "fields": {
+                          "text": "Setting 32 (amount)",
+                          "horizontalExpand": true,
+                          "verticalAlign": "Center"
+                        }
+                      },
+                      {
+                        "id": "bb9fe31cbd08342b",
+                        "name": "Value",
+                        "type": "Slider",
+                        "fields": {
+                          "customMinimumSize": [160, 24],
+                          "verticalAlign": "Center",
+                          "value": 15
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "id": "d66385f3b0887d82",
+                    "name": "Row33",
+                    "type": "Row",
+                    "fields": {
+                      "customMinimumSize": [0, 36],
+                      "separation": 12
+                    },
+                    "children": [
+                      {
+                        "id": "3dc0c063ea518201",
+                        "name": "Label",
+                        "type": "Label",
+                        "fields": {
+                          "text": "Setting 33 (text)",
+                          "horizontalExpand": true,
+                          "verticalAlign": "Center"
+                        }
+                      },
+                      {
+                        "id": "ed16fbda132cce6d",
+                        "name": "Value",
+                        "type": "LineEdit",
+                        "fields": {
+                          "customMinimumSize": [160, 0],
+                          "verticalAlign": "Center",
+                          "text": "Value 33"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "id": "4268bb8ee4c4b4c2",
+                    "name": "Row34",
+                    "type": "Row",
+                    "fields": {
+                      "customMinimumSize": [0, 36],
+                      "separation": 12
+                    },
+                    "children": [
+                      {
+                        "id": "abc024aebdc3297c",
+                        "name": "Label",
+                        "type": "Label",
+                        "fields": {
+                          "text": "Setting 34 (toggle)",
+                          "horizontalExpand": true,
+                          "verticalAlign": "Center"
+                        }
+                      },
+                      {
+                        "id": "90117b8f60a759b8",
+                        "name": "Value",
+                        "type": "CheckBox",
+                        "fields": {
+                          "text": "On",
+                          "checked": false,
+                          "verticalAlign": "Center"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "id": "f44ebf707310888f",
+                    "name": "Row35",
+                    "type": "Row",
+                    "fields": {
+                      "customMinimumSize": [0, 36],
+                      "separation": 12
+                    },
+                    "children": [
+                      {
+                        "id": "2d34b3a9f4bab575",
+                        "name": "Label",
+                        "type": "Label",
+                        "fields": {
+                          "text": "Setting 35 (amount)",
+                          "horizontalExpand": true,
+                          "verticalAlign": "Center"
+                        }
+                      },
+                      {
+                        "id": "cb7ececca8a677bd",
+                        "name": "Value",
+                        "type": "Slider",
+                        "fields": {
+                          "customMinimumSize": [160, 24],
+                          "verticalAlign": "Center",
+                          "value": 36
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "id": "3afef45b3aa8af35",
+                    "name": "Row36",
+                    "type": "Row",
+                    "fields": {
+                      "customMinimumSize": [0, 36],
+                      "separation": 12
+                    },
+                    "children": [
+                      {
+                        "id": "9d966b352094686c",
+                        "name": "Label",
+                        "type": "Label",
+                        "fields": {
+                          "text": "Setting 36 (text)",
+                          "horizontalExpand": true,
+                          "verticalAlign": "Center"
+                        }
+                      },
+                      {
+                        "id": "22ff164d1e43a25b",
+                        "name": "Value",
+                        "type": "LineEdit",
+                        "fields": {
+                          "customMinimumSize": [160, 0],
+                          "verticalAlign": "Center",
+                          "text": "Value 36"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "id": "fe7d652e6c15cfab",
+                    "name": "Row37",
+                    "type": "Row",
+                    "fields": {
+                      "customMinimumSize": [0, 36],
+                      "separation": 12
+                    },
+                    "children": [
+                      {
+                        "id": "5bc4c3b8e2d71088",
+                        "name": "Label",
+                        "type": "Label",
+                        "fields": {
+                          "text": "Setting 37 (toggle)",
+                          "horizontalExpand": true,
+                          "verticalAlign": "Center"
+                        }
+                      },
+                      {
+                        "id": "04970cceacc8517b",
+                        "name": "Value",
+                        "type": "CheckBox",
+                        "fields": {
+                          "text": "On",
+                          "checked": true,
+                          "verticalAlign": "Center"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "id": "3b5473c6180b827c",
+                    "name": "Row38",
+                    "type": "Row",
+                    "fields": {
+                      "customMinimumSize": [0, 36],
+                      "separation": 12
+                    },
+                    "children": [
+                      {
+                        "id": "d2dc6b827cfbb6c5",
+                        "name": "Label",
+                        "type": "Label",
+                        "fields": {
+                          "text": "Setting 38 (amount)",
+                          "horizontalExpand": true,
+                          "verticalAlign": "Center"
+                        }
+                      },
+                      {
+                        "id": "9c2b533a2dc2fc96",
+                        "name": "Value",
+                        "type": "Slider",
+                        "fields": {
+                          "customMinimumSize": [160, 24],
+                          "verticalAlign": "Center",
+                          "value": 57
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "id": "b598470b59c6b8a2",
+                    "name": "Row39",
+                    "type": "Row",
+                    "fields": {
+                      "customMinimumSize": [0, 36],
+                      "separation": 12
+                    },
+                    "children": [
+                      {
+                        "id": "039935952165b73b",
+                        "name": "Label",
+                        "type": "Label",
+                        "fields": {
+                          "text": "Setting 39 (text)",
+                          "horizontalExpand": true,
+                          "verticalAlign": "Center"
+                        }
+                      },
+                      {
+                        "id": "fd5931293fa8a9d4",
+                        "name": "Value",
+                        "type": "LineEdit",
+                        "fields": {
+                          "customMinimumSize": [160, 0],
+                          "verticalAlign": "Center",
+                          "text": "Value 39"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "id": "e40abf06367dc97a",
+                    "name": "Row40",
+                    "type": "Row",
+                    "fields": {
+                      "customMinimumSize": [0, 36],
+                      "separation": 12
+                    },
+                    "children": [
+                      {
+                        "id": "c6d24476110301db",
+                        "name": "Label",
+                        "type": "Label",
+                        "fields": {
+                          "text": "Setting 40 (toggle)",
+                          "horizontalExpand": true,
+                          "verticalAlign": "Center"
+                        }
+                      },
+                      {
+                        "id": "280c734ca0c1c9ed",
+                        "name": "Value",
+                        "type": "CheckBox",
+                        "fields": {
+                          "text": "On",
+                          "checked": false,
+                          "verticalAlign": "Center"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "8ff8016176e82e31",
+        "name": "Fields",
+        "type": "Box",
+        "fields": {
+          "offsetLeft": 816,
+          "offsetTop": 24,
+          "offsetRight": 1256,
+          "offsetBottom": 696
+        },
+        "children": [
+          {
+            "id": "cecb954b591a8926",
+            "name": "Form",
+            "type": "Column",
+            "fields": {
+              "anchorRight": 1,
+              "anchorBottom": 1,
+              "offsetLeft": 20,
+              "offsetTop": 16,
+              "offsetRight": -20,
+              "offsetBottom": -16,
+              "separation": 8
+            },
+            "children": [
+              {
+                "id": "3970426ac25c2cdf",
+                "name": "NameLabel",
+                "type": "Label",
+                "fields": {
+                  "text": "Name"
+                }
+              },
+              {
+                "id": "94996aa5df6515a7",
+                "name": "Name",
+                "type": "LineEdit",
+                "fields": {
+                  "customMinimumSize": [0, 36],
+                  "placeholder": "Your name",
+                  "maxLength": 24
+                }
+              },
+              {
+                "id": "95d19489162b14c8",
+                "name": "QualityLabel",
+                "type": "Label",
+                "fields": {
+                  "text": "Quality"
+                }
+              },
+              {
+                "id": "d7ca2e37739db2b5",
+                "name": "Quality",
+                "type": "OptionButton",
+                "fields": {
+                  "customMinimumSize": [0, 36],
+                  "items": "Low\nMedium\nHigh\nUltra",
+                  "selected": 1
+                }
+              },
+              {
+                "id": "a461f3e44853e33f",
+                "name": "ItemsLabel",
+                "type": "Label",
+                "fields": {
+                  "text": "Items"
+                }
+              },
+              {
+                "id": "1c5252d9a836869d",
+                "name": "Items",
+                "type": "ItemList",
+                "fields": {
+                  "verticalExpand": true
+                }
+              },
+              {
+                "id": "e73d150fa6e4e32d",
+                "name": "Status",
+                "type": "Label",
+                "fields": {
+                  "customMinimumSize": [0, 28],
+                  "verticalAlign": "Center",
+                  "text": "Status: nothing yet",
+                  "ellipsis": true
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

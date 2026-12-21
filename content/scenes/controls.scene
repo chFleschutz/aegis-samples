@@ -1,0 +1,129 @@
+{
+  "type": "Scene",
+  "id": "a5d3e960905ee698",
+  "version": 1,
+  "types": {
+    "AmbientLight": 1,
+    "Camera": 1,
+    "ControlsGallery": 1,
+    "DirectionalLight": 1,
+    "MainCamera": 1,
+    "SceneInstance": 1,
+    "Sky": 1,
+    "Transform": 1,
+    "UiCanvas": 1
+  },
+  "entities": [
+    {
+      "id": "2b6785b2b4c09fea",
+      "name": "Ambient Light",
+      "children": [],
+      "components": {
+        "AmbientLight": {
+          "color": [1, 1, 1],
+          "intensity": 1
+        },
+        "Transform": {
+          "location": [0, 0, 0],
+          "rotation": [0, 0, 0, 1],
+          "scale": [1, 1, 1]
+        }
+      }
+    },
+    {
+      "id": "41596f7d74b772df",
+      "name": "UI",
+      "children": [],
+      "components": {
+        "Transform": {
+          "location": [0, 0, 0],
+          "rotation": [0, 0, 0, 1],
+          "scale": [1, 1, 1]
+        },
+        "UiCanvas": {
+          "document": "784423dd7d6beda5",
+          "sortOrder": 0,
+          "scaleMode": "ReferenceResolution",
+          "referenceResolution": [1280, 720],
+          "match": 0.5,
+          "visible": true,
+          "modal": false
+        }
+      },
+      "scripts": [
+        {
+          "ControlsGallery": {
+            "name": "Fields/Form/Name",
+            "quality": "Fields/Form/Quality",
+            "items": "Fields/Form/Items",
+            "status": "Fields/Form/Status"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b714e6773ada10a3",
+      "name": "Camera",
+      "children": [],
+      "components": {
+        "Camera": {
+          "fov": 1.0471976,
+          "near": 0.1,
+          "far": 1000
+        },
+        "MainCamera": {},
+        "Transform": {
+          "location": [0, -3, 0],
+          "rotation": [0, 0, 0, 1],
+          "scale": [1, 1, 1]
+        }
+      }
+    },
+    {
+      "id": "05b1721bac97f6d6",
+      "name": "Directional Light",
+      "children": [],
+      "components": {
+        "DirectionalLight": {
+          "color": [1, 1, 1],
+          "intensity": 1
+        },
+        "Transform": {
+          "location": [0, 0, 0],
+          "rotation": [0.46193975, 0.19134173, 0.3314136, 0.8001031],
+          "scale": [1, 1, 1]
+        }
+      }
+    },
+    {
+      "id": "7436a770880e8ac5",
+      "name": "DamagedHelmet",
+      "children": [],
+      "components": {
+        "SceneInstance": {
+          "scene": "2921b134213ff511"
+        },
+        "Transform": {
+          "location": [0, 0, 0],
+          "rotation": [0, 0, 0, 1],
+          "scale": [1, 1, 1]
+        }
+      }
+    },
+    {
+      "id": "5b0f19b2f8420b33",
+      "name": "Sky",
+      "children": [],
+      "components": {
+        "Sky": {
+          "environment": "09e80a13cdf16414"
+        },
+        "Transform": {
+          "location": [0, 0, 0],
+          "rotation": [0, 0, 0, 1],
+          "scale": [1, 1, 1]
+        }
+      }
+    }
+  ]
+}
