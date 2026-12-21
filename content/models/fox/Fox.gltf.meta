@@ -16,7 +16,18 @@
     "Entity/fox": "fd76071e460caa56",
     "Entity/root": "d2f43ff175dd8c88",
     "Material/fox_material": "ffa60e814daf9a34",
-    "Skeleton/#0": "35e129819b99264f",
+    "Skeleton/#0": {
+      "id": "35e129819b99264f",
+      "sockets": [
+        {
+          "name": "Hat",
+          "joint": "b_Head_05",
+          "translation": [3, 13, 0],
+          "rotation": [-0.70710677, 0, 0, 0.70710677],
+          "scale": [28, 28, 28]
+        }
+      ]
+    },
     "StaticMesh/fox1/0": "1d1f535706f76af1"
   }
 }
