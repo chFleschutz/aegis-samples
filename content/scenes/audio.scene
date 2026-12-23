@@ -11,8 +11,13 @@
     "KinematicMovementController": 1,
     "MainCamera": 1,
     "MeshRenderer": 1,
+    "MusicSwitch": 1,
+    "PauseMenu": 1,
+    "QuickSave": 1,
     "Sky": 1,
-    "Transform": 1
+    "SoundPad": 1,
+    "Transform": 1,
+    "UiCanvas": 1
   },
   "entities": [
     {
@@ -38,8 +43,12 @@
       "components": {
         "AudioSource": {
           "clip": "ef02d3e6e83754b3",
+          "bus": "Ambience",
           "volume": 1,
           "pitch": 1,
+          "pitchVariation": 0,
+          "volumeVariation": 0,
+          "fadeInSeconds": 2,
           "loop": true,
           "playOnBegin": true,
           "spatial": true,
@@ -87,6 +96,27 @@
       ]
     },
     {
+      "id": "5b9c1bcc1db2f400",
+      "name": "Keys",
+      "children": [],
+      "components": {
+        "Transform": {
+          "location": [0, 0, 0],
+          "rotation": [0, 0, 0, 1],
+          "scale": [1, 1, 1]
+        },
+        "UiCanvas": {
+          "document": "7ebf12a2482d0e6f",
+          "sortOrder": 0,
+          "scaleMode": "ReferenceResolution",
+          "referenceResolution": [1920, 1080],
+          "match": 0.5,
+          "visible": true,
+          "modal": false
+        }
+      }
+    },
+    {
       "id": "64947087eccd7af0",
       "name": "Skybox",
       "children": [],
@@ -132,6 +162,101 @@
           "scale": [1, 1, 1]
         }
       }
+    },
+    {
+      "id": "a0570fe495fd1c55",
+      "name": "Music",
+      "children": [],
+      "components": {
+        "Transform": {
+          "location": [0, 0, 0],
+          "rotation": [0, 0, 0, 1],
+          "scale": [1, 1, 1]
+        }
+      },
+      "scripts": [
+        {
+          "MusicSwitch": {
+            "trackA": "240b634b09f1dec2",
+            "trackB": "feb3dd15ab319ea9",
+            "action": "Music",
+            "fadeSeconds": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "e21008d4e7f10f56",
+      "name": "Pause Menu",
+      "children": [],
+      "components": {
+        "Transform": {
+          "location": [0, 0, 0],
+          "rotation": [0, 0, 0, 1],
+          "scale": [1, 1, 1]
+        },
+        "UiCanvas": {
+          "document": "c38eedb7f08bb025",
+          "sortOrder": 1,
+          "scaleMode": "ReferenceResolution",
+          "referenceResolution": [1920, 1080],
+          "match": 0.5,
+          "visible": false,
+          "modal": true
+        }
+      },
+      "scripts": [
+        {
+          "PauseMenu": {
+            "action": "Pause",
+            "hud": "5b9c1bcc1db2f400",
+            "hint": "Hud/Hint",
+            "resume": "Menu/Items/Resume",
+            "showHint": "Menu/Items/ShowHint",
+            "timeScale": "Menu/Items/TimeScale"
+          }
+        }
+      ]
+    },
+    {
+      "id": "e976fbe39d3b6b45",
+      "name": "Quick Save",
+      "children": [],
+      "components": {
+        "Transform": {
+          "location": [0, 0, 0],
+          "rotation": [0, 0, 0, 1],
+          "scale": [1, 1, 1]
+        }
+      },
+      "scripts": [
+        {
+          "QuickSave": {}
+        }
+      ]
+    },
+    {
+      "id": "f87dedada2159880",
+      "name": "Sound Pad",
+      "children": [],
+      "components": {
+        "Transform": {
+          "location": [0, 0, 0],
+          "rotation": [0, 0, 0, 1],
+          "scale": [1, 1, 1]
+        }
+      },
+      "scripts": [
+        {
+          "SoundPad": {
+            "clip": "4c67560000a1ae00",
+            "action": "Shot",
+            "bus": "Effects",
+            "pitchVariation": 0.15,
+            "volumeVariation": 0.3
+          }
+        }
+      ]
     }
   ]
 }
