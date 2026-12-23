@@ -8,7 +8,9 @@
   "input": {
     "actions": {
       "Jump": ["Space", "GamepadA"],
+      "Music": ["M"],
       "Pause": ["Escape"],
+      "Shot": ["F"],
       "Spawn": ["E", "GamepadX"]
     },
     "axes": {

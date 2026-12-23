@@ -15,8 +15,21 @@ reference assets by ID. `.aegis/` holds the local cache and is never committed.
 - `content/environments/` - HDR skies
 - `content/scenes/` - the examples' scenes; stress scenes in `stress/`, `aegis-test`'s in `tests/`
 - `content/prefabs/` - scenes that scripts spawn
-- `project.aegis` - the project file: the input map the gameplay scene's scripts read
+- `content/sounds/` - short sounds, and the audio scene's two music loops ([below](#music-loops))
+- `project.aegis` - the project file: the input map the gameplay and audio scenes' scripts read
 - `screenshots/` - the models' screenshots, linked from their READMEs
+
+## Music loops
+
+`content/sounds/music_a.wav` and `music_b.wav` are generated tones made for this project, not third-party
+audio: 8 s each (four bars at 120 bpm), 16-bit mono at 22.05 kHz, scaled to a peak of 0.3. Every note is a
+sum of a few sine harmonics with a short linear attack and an exponential decay, and one that rings past
+the end is added to the start, so the loop has no seam. Their sidecars mark them `"streamed": true`.
+
+- `music_a.wav`, calm and low: Am, F, C and G as held triads (the fundamental and a second harmonic at
+  1/4), with each chord's notes an octave higher in quarter notes above them.
+- `music_b.wav`, bright and quick: D, A, Bm and G in eighth notes over a bass note on each beat (the
+  fundamental, a third harmonic at 1/9 and a fifth at 1/25).
 
 ## Credits
 

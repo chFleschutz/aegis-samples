@@ -1,0 +1,45 @@
+{
+  "type": "UiDocument",
+  "id": "7ebf12a2482d0e6f",
+  "version": 1,
+  "types": {
+    "Control": 1,
+    "Label": 1
+  },
+  "root": {
+    "id": "f535805485655236",
+    "name": "Root",
+    "type": "Control",
+    "fields": {
+      "anchorRight": 1,
+      "anchorBottom": 1,
+      "mouseFilter": "Ignore",
+      "theme": "237d0449e0ae1aa6"
+    },
+    "children": [
+      {
+        "id": "f3f86dc303d4db0f",
+        "name": "Hud",
+        "type": "Control",
+        "fields": {
+          "anchorRight": 1,
+          "anchorBottom": 1,
+          "offsetLeft": 48,
+          "offsetTop": 40,
+          "offsetRight": -48,
+          "offsetBottom": -40
+        },
+        "children": [
+          {
+            "id": "99be22656da094a3",
+            "name": "Hint",
+            "type": "Label",
+            "fields": {
+              "text": "M: the other music track\nF: a shot, again to overlap\nEsc: pause\nF5: save, F9: load"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
