@@ -1,0 +1,556 @@
+{
+  "type": "Scene",
+  "id": "e350df17526fba27",
+  "version": 1,
+  "types": {
+    "AmbientLight": 1,
+    "Camera": 1,
+    "CharacterController": 1,
+    "Checkpoint": 1,
+    "Collider": 1,
+    "DirectionalLight": 1,
+    "DynamicTag": 1,
+    "FirstPersonController": 1,
+    "JumpPad": 1,
+    "KillZone": 1,
+    "MainCamera": 1,
+    "MeshRenderer": 1,
+    "Sky": 1,
+    "Transform": 1
+  },
+  "entities": [
+    {
+      "id": "6b33c8779c463a27",
+      "name": "Player",
+      "children": ["eb488d4372ffebae"],
+      "components": {
+        "CharacterController": {
+          "radius": 0.3,
+          "height": 1.8,
+          "maxSlope": 50,
+          "stepHeight": 0.3,
+          "pushStrength": 100,
+          "gravityFactor": 1,
+          "layer": ""
+        },
+        "DynamicTag": {},
+        "Transform": {
+          "location": [0, 0, 0],
+          "rotation": [0, 0, 0, 1],
+          "scale": [1, 1, 1]
+        }
+      },
+      "scripts": [
+        {
+          "FirstPersonController": {
+            "camera": "eb488d4372ffebae",
+            "mouseSensitivity": 0.002,
+            "lookSpeed": 3,
+            "walkSpeed": 5,
+            "sprintSpeed": 8,
+            "acceleration": 60,
+            "airAcceleration": 20,
+            "jumpSpeed": 5,
+            "airJumps": 1,
+            "wallRunSeconds": 2,
+            "wallRunMinSpeed": 3,
+            "wallJumpSpeed": 5,
+            "slideHeight": 0.9,
+            "slideDeceleration": 3,
+            "crouchSpeed": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "eb488d4372ffebae",
+      "name": "Player Camera",
+      "children": [],
+      "components": {
+        "Camera": {
+          "fov": 1.3089969,
+          "near": 0.05,
+          "far": 1000
+        },
+        "DynamicTag": {},
+        "MainCamera": {},
+        "Transform": {
+          "location": [0, 0, 1.65],
+          "rotation": [0, 0, 0, 1],
+          "scale": [1, 1, 1]
+        }
+      }
+    },
+    {
+      "id": "f9a734b258d99ca3",
+      "name": "Directional Light",
+      "children": [],
+      "components": {
+        "DirectionalLight": {
+          "color": [1, 1, 1],
+          "intensity": 1
+        },
+        "Transform": {
+          "location": [0, 0, 0],
+          "rotation": [-0.19134173, 0.46193975, 0.8001031, -0.3314136],
+          "scale": [1, 1, 1]
+        }
+      }
+    },
+    {
+      "id": "178b18c7d3ac45c2",
+      "name": "Ambient Light",
+      "children": [],
+      "components": {
+        "AmbientLight": {
+          "color": [1, 1, 1],
+          "intensity": 0.3
+        },
+        "Transform": {
+          "location": [0, 0, 0],
+          "rotation": [0, 0, 0, 1],
+          "scale": [1, 1, 1]
+        }
+      }
+    },
+    {
+      "id": "6b37d7972bce59ef",
+      "name": "Skybox",
+      "children": [],
+      "components": {
+        "Sky": {
+          "environment": "09e80a13cdf16414"
+        },
+        "Transform": {
+          "location": [0, 0, 0],
+          "rotation": [0, 0, 0, 1],
+          "scale": [1, 1, 1]
+        }
+      }
+    },
+    {
+      "id": "6e38e734d1d14159",
+      "name": "Start Platform",
+      "children": [],
+      "components": {
+        "Collider": {
+          "shape": "Box",
+          "halfExtents": [1, 1, 1],
+          "radius": 0.5,
+          "halfHeight": 0.5,
+          "mesh": null,
+          "offset": [0, 0, 0],
+          "sensor": false,
+          "layer": ""
+        },
+        "MeshRenderer": {
+          "mesh": "1f57e55da564f514",
+          "material": "aa59a60926ef9ae9"
+        },
+        "Transform": {
+          "location": [0.0, 3.0, -0.5],
+          "rotation": [0, 0, 0, 1],
+          "scale": [3.0, 6.0, 0.5]
+        }
+      }
+    },
+    {
+      "id": "5f100c06f2bf7a8d",
+      "name": "Checkpoint 1",
+      "children": ["8c29c8446d485a10"],
+      "components": {
+        "Collider": {
+          "shape": "Box",
+          "halfExtents": [3, 0.5, 1.5],
+          "radius": 0.5,
+          "halfHeight": 0.5,
+          "mesh": null,
+          "offset": [0, 0, 1.5],
+          "sensor": true,
+          "layer": ""
+        },
+        "Transform": {
+          "location": [0, 0, 0],
+          "rotation": [0, 0, 0, 1],
+          "scale": [1, 1, 1]
+        }
+      },
+      "scripts": [
+        {
+          "Checkpoint": {
+            "player": "6b33c8779c463a27"
+          }
+        }
+      ]
+    },
+    {
+      "id": "8c29c8446d485a10",
+      "name": "Checkpoint 1 Strip",
+      "children": [],
+      "components": {
+        "MeshRenderer": {
+          "mesh": "1f57e55da564f514",
+          "material": "0fe7fe59044875c6"
+        },
+        "Transform": {
+          "location": [0, 0, 0.01],
+          "rotation": [0, 0, 0, 1],
+          "scale": [3, 0.15, 0.01]
+        }
+      }
+    },
+    {
+      "id": "60e6df0299a11d90",
+      "name": "Wall Platform",
+      "children": [],
+      "components": {
+        "Collider": {
+          "shape": "Box",
+          "halfExtents": [1, 1, 1],
+          "radius": 0.5,
+          "halfHeight": 0.5,
+          "mesh": null,
+          "offset": [0, 0, 0],
+          "sensor": false,
+          "layer": ""
+        },
+        "MeshRenderer": {
+          "mesh": "1f57e55da564f514",
+          "material": "ef9b76c1df6fd914"
+        },
+        "Transform": {
+          "location": [0.0, 26.0, -0.5],
+          "rotation": [0, 0, 0, 1],
+          "scale": [3.0, 6.0, 0.5]
+        }
+      }
+    },
+    {
+      "id": "a5cc0d7218d19958",
+      "name": "Checkpoint 2",
+      "children": ["a26bfca61415847a"],
+      "components": {
+        "Collider": {
+          "shape": "Box",
+          "halfExtents": [3, 0.5, 1.5],
+          "radius": 0.5,
+          "halfHeight": 0.5,
+          "mesh": null,
+          "offset": [0, 0, 1.5],
+          "sensor": true,
+          "layer": ""
+        },
+        "Transform": {
+          "location": [0, 23, 0],
+          "rotation": [0, 0, 0, 1],
+          "scale": [1, 1, 1]
+        }
+      },
+      "scripts": [
+        {
+          "Checkpoint": {
+            "player": "6b33c8779c463a27"
+          }
+        }
+      ]
+    },
+    {
+      "id": "a26bfca61415847a",
+      "name": "Checkpoint 2 Strip",
+      "children": [],
+      "components": {
+        "MeshRenderer": {
+          "mesh": "1f57e55da564f514",
+          "material": "0fe7fe59044875c6"
+        },
+        "Transform": {
+          "location": [0, 0, 0.01],
+          "rotation": [0, 0, 0, 1],
+          "scale": [3, 0.15, 0.01]
+        }
+      }
+    },
+    {
+      "id": "8caea238f56a39d0",
+      "name": "Wall",
+      "children": [],
+      "components": {
+        "Collider": {
+          "shape": "Box",
+          "halfExtents": [1, 1, 1],
+          "radius": 0.5,
+          "halfHeight": 0.5,
+          "mesh": null,
+          "offset": [0, 0, 0],
+          "sensor": false,
+          "layer": ""
+        },
+        "MeshRenderer": {
+          "mesh": "1f57e55da564f514",
+          "material": "5cf610380bba503e"
+        },
+        "Transform": {
+          "location": [1.25, 39.5, 1.5],
+          "rotation": [0, 0, 0, 1],
+          "scale": [0.25, 7.5, 3.5]
+        }
+      }
+    },
+    {
+      "id": "6d7c5418794e0c46",
+      "name": "Beam Platform",
+      "children": [],
+      "components": {
+        "Collider": {
+          "shape": "Box",
+          "halfExtents": [1, 1, 1],
+          "radius": 0.5,
+          "halfHeight": 0.5,
+          "mesh": null,
+          "offset": [0, 0, 0],
+          "sensor": false,
+          "layer": ""
+        },
+        "MeshRenderer": {
+          "mesh": "1f57e55da564f514",
+          "material": "aa59a60926ef9ae9"
+        },
+        "Transform": {
+          "location": [0.0, 63.0, -0.5],
+          "rotation": [0, 0, 0, 1],
+          "scale": [3.0, 11.0, 0.5]
+        }
+      }
+    },
+    {
+      "id": "5e519bb5c44eb93a",
+      "name": "Checkpoint 3",
+      "children": ["6a560253729999a5"],
+      "components": {
+        "Collider": {
+          "shape": "Box",
+          "halfExtents": [3, 0.5, 1.5],
+          "radius": 0.5,
+          "halfHeight": 0.5,
+          "mesh": null,
+          "offset": [0, 0, 1.5],
+          "sensor": true,
+          "layer": ""
+        },
+        "Transform": {
+          "location": [0, 54, 0],
+          "rotation": [0, 0, 0, 1],
+          "scale": [1, 1, 1]
+        }
+      },
+      "scripts": [
+        {
+          "Checkpoint": {
+            "player": "6b33c8779c463a27"
+          }
+        }
+      ]
+    },
+    {
+      "id": "6a560253729999a5",
+      "name": "Checkpoint 3 Strip",
+      "children": [],
+      "components": {
+        "MeshRenderer": {
+          "mesh": "1f57e55da564f514",
+          "material": "0fe7fe59044875c6"
+        },
+        "Transform": {
+          "location": [0, 0, 0.01],
+          "rotation": [0, 0, 0, 1],
+          "scale": [3, 0.15, 0.01]
+        }
+      }
+    },
+    {
+      "id": "524d9560d078ee0e",
+      "name": "Beam",
+      "children": [],
+      "components": {
+        "Collider": {
+          "shape": "Box",
+          "halfExtents": [1, 1, 1],
+          "radius": 0.5,
+          "halfHeight": 0.5,
+          "mesh": null,
+          "offset": [0, 0, 0],
+          "sensor": false,
+          "layer": ""
+        },
+        "MeshRenderer": {
+          "mesh": "1f57e55da564f514",
+          "material": "75beeae89401f524"
+        },
+        "Transform": {
+          "location": [0.0, 62.5, 2.85],
+          "rotation": [0, 0, 0, 1],
+          "scale": [3.5, 1.5, 1.75]
+        }
+      }
+    },
+    {
+      "id": "fd6bb278d373490e",
+      "name": "Checkpoint 4",
+      "children": ["fe575720515c396d"],
+      "components": {
+        "Collider": {
+          "shape": "Box",
+          "halfExtents": [3, 0.5, 1.5],
+          "radius": 0.5,
+          "halfHeight": 0.5,
+          "mesh": null,
+          "offset": [0, 0, 1.5],
+          "sensor": true,
+          "layer": ""
+        },
+        "Transform": {
+          "location": [0, 67, 0],
+          "rotation": [0, 0, 0, 1],
+          "scale": [1, 1, 1]
+        }
+      },
+      "scripts": [
+        {
+          "Checkpoint": {
+            "player": "6b33c8779c463a27"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fe575720515c396d",
+      "name": "Checkpoint 4 Strip",
+      "children": [],
+      "components": {
+        "MeshRenderer": {
+          "mesh": "1f57e55da564f514",
+          "material": "0fe7fe59044875c6"
+        },
+        "Transform": {
+          "location": [0, 0, 0.01],
+          "rotation": [0, 0, 0, 1],
+          "scale": [3, 0.15, 0.01]
+        }
+      }
+    },
+    {
+      "id": "5189115832ee8f97",
+      "name": "Jump Pad",
+      "children": [],
+      "components": {
+        "Collider": {
+          "shape": "Box",
+          "halfExtents": [1, 1, 4],
+          "radius": 0.5,
+          "halfHeight": 0.5,
+          "mesh": null,
+          "offset": [0, 0, 3],
+          "sensor": true,
+          "layer": ""
+        },
+        "MeshRenderer": {
+          "mesh": "1f57e55da564f514",
+          "material": "da8afe6c2c394909"
+        },
+        "Transform": {
+          "location": [0, 71, 0.05],
+          "rotation": [0, 0, 0, 1],
+          "scale": [1.5, 1, 0.05]
+        }
+      },
+      "scripts": [
+        {
+          "JumpPad": {
+            "launch": [0, 8, 10.5]
+          }
+        }
+      ]
+    },
+    {
+      "id": "647d0f0b8faa93ce",
+      "name": "Upper Platform",
+      "children": [],
+      "components": {
+        "Collider": {
+          "shape": "Box",
+          "halfExtents": [1, 1, 1],
+          "radius": 0.5,
+          "halfHeight": 0.5,
+          "mesh": null,
+          "offset": [0, 0, 0],
+          "sensor": false,
+          "layer": ""
+        },
+        "MeshRenderer": {
+          "mesh": "1f57e55da564f514",
+          "material": "ef9b76c1df6fd914"
+        },
+        "Transform": {
+          "location": [0.0, 84.0, 3.5],
+          "rotation": [0, 0, 0, 1],
+          "scale": [3.0, 7.0, 0.5]
+        }
+      }
+    },
+    {
+      "id": "5b971f747aa5971f",
+      "name": "Finish Platform",
+      "children": [],
+      "components": {
+        "Collider": {
+          "shape": "Box",
+          "halfExtents": [1, 1, 1],
+          "radius": 0.5,
+          "halfHeight": 0.5,
+          "mesh": null,
+          "offset": [0, 0, 0],
+          "sensor": false,
+          "layer": ""
+        },
+        "MeshRenderer": {
+          "mesh": "1f57e55da564f514",
+          "material": "0d47203ca48af3de"
+        },
+        "Transform": {
+          "location": [-8.5, 84.0, 3.25],
+          "rotation": [0, 0, 0, 1],
+          "scale": [5.5, 6.0, 0.5]
+        }
+      }
+    },
+    {
+      "id": "e4e703cc7c733ea2",
+      "name": "Kill Zone",
+      "children": [],
+      "components": {
+        "Collider": {
+          "shape": "Box",
+          "halfExtents": [1, 1, 1],
+          "radius": 0.5,
+          "halfHeight": 0.5,
+          "mesh": null,
+          "offset": [0, 0, 0],
+          "sensor": true,
+          "layer": ""
+        },
+        "Transform": {
+          "location": [0, 44, -10],
+          "rotation": [0, 0, 0, 1],
+          "scale": [60, 90, 1]
+        }
+      },
+      "scripts": [
+        {
+          "KillZone": {
+            "player": "6b33c8779c463a27"
+          }
+        }
+      ]
+    }
+  ]
+}

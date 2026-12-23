@@ -1,17 +1,22 @@
 // The Examples project's settings (aegis.project_file): its name, version and icon (the window's title and icon, and on
-// Windows Examples.exe's icon and version), the input map the gameplay scene's scripts read (Pause opens its pause
-// menu), and its collision layers: the gameplay scene's Ball passes through its Ghost.
+// Windows Examples.exe's icon and version), the input map the gameplay and movement scenes' scripts read (Pause opens the
+// first one's pause menu and gives the second one's cursor back), and its collision layers: the gameplay scene's Ball
+// passes through its Ghost.
 {
   "name": "Aegis Examples",
   "version": "0.1.0",
   "icon": "ui/icon.png",
   "input": {
     "actions": {
+      "Crouch": ["LeftControl", "C", "GamepadB"],
       "Jump": ["Space", "GamepadA"],
       "Pause": ["Escape"],
-      "Spawn": ["E", "GamepadX"]
+      "Spawn": ["E", "GamepadX"],
+      "Sprint": ["LeftShift", "GamepadLeftThumb"]
     },
     "axes": {
+      "LookX": [{ "axis": "GamepadRightX" }],
+      "LookY": [{ "axis": "GamepadRightY", "scale": -1 }],
       "MoveX": [
         { "negative": "A", "positive": "D" },
         { "negative": "Left", "positive": "Right" },
