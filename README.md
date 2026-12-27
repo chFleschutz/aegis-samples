@@ -16,7 +16,7 @@ reference assets by ID. `.aegis/` holds the local cache and is never committed.
 - `content/scenes/` - the examples' scenes; stress scenes in `stress/`, `aegis-test`'s in `tests/`
 - `content/prefabs/` - scenes that scripts spawn
 - `content/sounds/` - short sounds, and the audio scene's two music loops ([below](#music-loops))
-- `project.aegis` - the project file: the input map the gameplay, movement and audio scenes' scripts read
+- `project.aegis` - the project file: the input map the gameplay, movement, audio and flow scenes' scripts read
 - `screenshots/` - the models' screenshots, linked from their READMEs
 
 ## Music loops

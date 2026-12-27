@@ -1,0 +1,107 @@
+{
+  "type": "UiDocument",
+  "id": "9f87bc63c488d554",
+  "version": 1,
+  "types": {
+    "Box": 1,
+    "Button": 1,
+    "Column": 1,
+    "Control": 1,
+    "Label": 1
+  },
+  "root": {
+    "id": "1f30c2e7cfe84e91",
+    "name": "Root",
+    "type": "Control",
+    "fields": {
+      "anchorRight": 1,
+      "anchorBottom": 1,
+      "mouseFilter": "Ignore",
+      "theme": "237d0449e0ae1aa6"
+    },
+    "children": [
+      {
+        "id": "a687395325ed7f7d",
+        "name": "Backdrop",
+        "type": "Box",
+        "fields": {
+          "anchorRight": 1,
+          "anchorBottom": 1,
+          "mouseFilter": "Stop",
+          "themeVariation": "Backdrop"
+        }
+      },
+      {
+        "id": "282b5e421c450cd4",
+        "name": "Menu",
+        "type": "Box",
+        "fields": {
+          "anchorLeft": 0.5,
+          "anchorTop": 0.5,
+          "anchorRight": 0.5,
+          "anchorBottom": 0.5,
+          "offsetLeft": -320,
+          "offsetTop": -250,
+          "offsetRight": 320,
+          "offsetBottom": 250,
+          "mouseFilter": "Stop"
+        },
+        "children": [
+          {
+            "id": "4da786e09fed7f83",
+            "name": "Items",
+            "type": "Column",
+            "fields": {
+              "anchorRight": 1,
+              "anchorBottom": 1,
+              "offsetLeft": 56,
+              "offsetTop": 40,
+              "offsetRight": -56,
+              "offsetBottom": -40,
+              "separation": 28
+            },
+            "children": [
+              {
+                "id": "b42b50466078ffeb",
+                "name": "Title",
+                "type": "Label",
+                "fields": {
+                  "themeVariation": "TitleLabel",
+                  "text": "Paused",
+                  "horizontalTextAlign": "Center"
+                }
+              },
+              {
+                "id": "f8408d854dff7d6b",
+                "name": "Resume",
+                "type": "Button",
+                "fields": {
+                  "customMinimumSize": [0, 80],
+                  "text": "Resume"
+                }
+              },
+              {
+                "id": "5f7f975b55b03f23",
+                "name": "Restart",
+                "type": "Button",
+                "fields": {
+                  "customMinimumSize": [0, 80],
+                  "text": "Restart"
+                }
+              },
+              {
+                "id": "ab9f18308261a33f",
+                "name": "QuitToMenu",
+                "type": "Button",
+                "fields": {
+                  "customMinimumSize": [0, 80],
+                  "text": "Quit to menu"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

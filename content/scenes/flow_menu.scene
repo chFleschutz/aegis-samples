@@ -1,0 +1,172 @@
+{
+  "type": "Scene",
+  "id": "b8a327ceb059b2a4",
+  "version": 1,
+  "types": {
+    "AmbientLight": 1,
+    "Camera": 1,
+    "Collider": 1,
+    "DirectionalLight": 1,
+    "DynamicTag": 1,
+    "MainCamera": 1,
+    "MainMenu": 1,
+    "MeshRenderer": 1,
+    "Rotator": 1,
+    "Sky": 1,
+    "Transform": 1,
+    "UiCanvas": 1
+  },
+  "entities": [
+    {
+      "id": "081724765becf31e",
+      "name": "Main Camera",
+      "children": [],
+      "components": {
+        "Camera": {
+          "fov": 1.0471976,
+          "near": 0.1,
+          "far": 1000
+        },
+        "MainCamera": {},
+        "Transform": {
+          "location": [-2, -9, 3],
+          "rotation": [-0.10452846, 0, 0, 0.9945219],
+          "scale": [1, 1, 1]
+        }
+      }
+    },
+    {
+      "id": "a24b19f0935c8771",
+      "name": "Floor",
+      "children": [],
+      "components": {
+        "Collider": {
+          "shape": "Box",
+          "halfExtents": [1, 1, 1],
+          "radius": 0.5,
+          "halfHeight": 0.5,
+          "offset": [0, 0, 0]
+        },
+        "MeshRenderer": {
+          "mesh": "1f57e55da564f514",
+          "material": "aa59a60926ef9ae9"
+        },
+        "Transform": {
+          "location": [0, 0, -0.5],
+          "rotation": [0, 0, 0, 1],
+          "scale": [10, 10, 0.5]
+        }
+      }
+    },
+    {
+      "id": "95844f3452fe5d68",
+      "name": "Directional Light",
+      "children": [],
+      "components": {
+        "DirectionalLight": {
+          "color": [1, 1, 1],
+          "intensity": 1
+        },
+        "Transform": {
+          "location": [0, 0, 0],
+          "rotation": [-0.19134173, 0.46193975, 0.8001031, -0.3314136],
+          "scale": [1, 1, 1]
+        }
+      }
+    },
+    {
+      "id": "804d7fd5d91f9fc5",
+      "name": "Ambient Light",
+      "children": [],
+      "components": {
+        "AmbientLight": {
+          "color": [1, 1, 1],
+          "intensity": 0.3
+        },
+        "Transform": {
+          "location": [0, 0, 0],
+          "rotation": [0, 0, 0, 1],
+          "scale": [1, 1, 1]
+        }
+      }
+    },
+    {
+      "id": "bbce0cb8bf5bc289",
+      "name": "Skybox",
+      "children": [],
+      "components": {
+        "Sky": {
+          "environment": "09e80a13cdf16414"
+        },
+        "Transform": {
+          "location": [0, 0, 0],
+          "rotation": [0, 0, 0, 1],
+          "scale": [1, 1, 1]
+        }
+      }
+    },
+    {
+      "id": "7a1939257e41ff34",
+      "name": "Turning Cube",
+      "children": [],
+      "components": {
+        "DynamicTag": {},
+        "MeshRenderer": {
+          "mesh": "1f57e55da564f514",
+          "material": "582b34fc4b536cd3"
+        },
+        "Transform": {
+          "location": [0.5, 0, 1.5],
+          "rotation": [0, 0, 0, 1],
+          "scale": [1, 1, 1]
+        }
+      },
+      "scripts": [
+        {
+          "Rotator": {
+            "speed": 0.5
+          }
+        }
+      ]
+    },
+    {
+      "id": "27bd3918df7f1998",
+      "name": "Main Menu",
+      "children": [],
+      "components": {
+        "Transform": {
+          "location": [0, 0, 0],
+          "rotation": [0, 0, 0, 1],
+          "scale": [1, 1, 1]
+        },
+        "UiCanvas": {
+          "document": "6273cf9a8aca18f9",
+          "sortOrder": 0,
+          "scaleMode": "ReferenceResolution",
+          "referenceResolution": [1920, 1080],
+          "match": 0.5,
+          "visible": true,
+          "modal": true
+        }
+      },
+      "scripts": [
+        {
+          "MainMenu": {
+            "level": "842cb10b1394b930",
+            "action": "Jump",
+            "items": "Menu/Items",
+            "prompt": "Menu/Prompt",
+            "play": "Menu/Items/Play",
+            "fullscreen": "Menu/Items/Fullscreen",
+            "vsync": "Menu/Items/VSync",
+            "rebind": "Menu/Items/Rebind",
+            "quit": "Menu/Items/Quit",
+            "inputs": "Menu/Items/Inputs",
+            "lastRun": "Menu/Items/LastRun",
+            "best": "Menu/Items/Best"
+          }
+        }
+      ]
+    }
+  ]
+}

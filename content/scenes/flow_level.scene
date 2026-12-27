@@ -1,0 +1,252 @@
+{
+  "type": "Scene",
+  "id": "842cb10b1394b930",
+  "version": 1,
+  "types": {
+    "AmbientLight": 1,
+    "Camera": 1,
+    "CharacterController": 1,
+    "CharacterInput": 1,
+    "Collider": 1,
+    "DirectionalLight": 1,
+    "DynamicTag": 1,
+    "Goal": 1,
+    "LevelMenu": 1,
+    "MainCamera": 1,
+    "MeshRenderer": 1,
+    "RunTimer": 1,
+    "Sky": 1,
+    "Transform": 1,
+    "UiCanvas": 1
+  },
+  "entities": [
+    {
+      "id": "a0e1ff5ca9456ffb",
+      "name": "Main Camera",
+      "children": [],
+      "components": {
+        "Camera": {
+          "fov": 1.0471976,
+          "near": 0.1,
+          "far": 1000
+        },
+        "MainCamera": {},
+        "Transform": {
+          "location": [0, -12, 6],
+          "rotation": [-0.20791169, 0, 0, 0.9781476],
+          "scale": [1, 1, 1]
+        }
+      }
+    },
+    {
+      "id": "c63313fb26414011",
+      "name": "Floor",
+      "children": [],
+      "components": {
+        "Collider": {
+          "shape": "Box",
+          "halfExtents": [1, 1, 1],
+          "radius": 0.5,
+          "halfHeight": 0.5,
+          "offset": [0, 0, 0]
+        },
+        "MeshRenderer": {
+          "mesh": "1f57e55da564f514",
+          "material": "aa59a60926ef9ae9"
+        },
+        "Transform": {
+          "location": [0, 0, -0.5],
+          "rotation": [0, 0, 0, 1],
+          "scale": [10, 10, 0.5]
+        }
+      }
+    },
+    {
+      "id": "d883d0a1379bbcbc",
+      "name": "Directional Light",
+      "children": [],
+      "components": {
+        "DirectionalLight": {
+          "color": [1, 1, 1],
+          "intensity": 1
+        },
+        "Transform": {
+          "location": [0, 0, 0],
+          "rotation": [-0.19134173, 0.46193975, 0.8001031, -0.3314136],
+          "scale": [1, 1, 1]
+        }
+      }
+    },
+    {
+      "id": "dc0d86bb20a79039",
+      "name": "Ambient Light",
+      "children": [],
+      "components": {
+        "AmbientLight": {
+          "color": [1, 1, 1],
+          "intensity": 0.3
+        },
+        "Transform": {
+          "location": [0, 0, 0],
+          "rotation": [0, 0, 0, 1],
+          "scale": [1, 1, 1]
+        }
+      }
+    },
+    {
+      "id": "ed9804bc99e735a8",
+      "name": "Skybox",
+      "children": [],
+      "components": {
+        "Sky": {
+          "environment": "09e80a13cdf16414"
+        },
+        "Transform": {
+          "location": [0, 0, 0],
+          "rotation": [0, 0, 0, 1],
+          "scale": [1, 1, 1]
+        }
+      }
+    },
+    {
+      "id": "566addcb9b4e5d58",
+      "name": "Character",
+      "children": ["facda3c6ae114c8d"],
+      "components": {
+        "CharacterController": {
+          "radius": 0.3,
+          "height": 1.8,
+          "maxSlope": 50,
+          "stepHeight": 0.3,
+          "pushStrength": 100
+        },
+        "DynamicTag": {},
+        "Transform": {
+          "location": [0, -3, 0],
+          "rotation": [0, 0, 0, 1],
+          "scale": [1, 1, 1]
+        }
+      },
+      "scripts": [
+        {
+          "CharacterInput": {
+            "speed": 4,
+            "jumpSpeed": 5
+          }
+        }
+      ]
+    },
+    {
+      "id": "facda3c6ae114c8d",
+      "name": "Character Body",
+      "children": [],
+      "components": {
+        "DynamicTag": {},
+        "MeshRenderer": {
+          "mesh": "1f57e55da564f514",
+          "material": "9ad18c73d472ee5f"
+        },
+        "Transform": {
+          "location": [0, 0, 0.9],
+          "rotation": [0, 0, 0, 1],
+          "scale": [0.3, 0.3, 0.9]
+        }
+      }
+    },
+    {
+      "id": "6a42ac30fb6b0f04",
+      "name": "Goal",
+      "children": [],
+      "components": {
+        "Collider": {
+          "shape": "Box",
+          "halfExtents": [1, 1, 1],
+          "radius": 0.5,
+          "halfHeight": 0.5,
+          "mesh": null,
+          "offset": [0, 0, 0],
+          "sensor": true,
+          "layer": ""
+        },
+        "MeshRenderer": {
+          "mesh": "1f57e55da564f514",
+          "material": "582b34fc4b536cd3"
+        },
+        "Transform": {
+          "location": [0, 2, 0.75],
+          "rotation": [0, 0, 0, 1],
+          "scale": [1.5, 0.5, 0.75]
+        }
+      },
+      "scripts": [
+        {
+          "Goal": {
+            "player": "566addcb9b4e5d58",
+            "menu": "b8a327ceb059b2a4"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b33a9563e54c88b9",
+      "name": "HUD",
+      "children": [],
+      "components": {
+        "Transform": {
+          "location": [0, 0, 0],
+          "rotation": [0, 0, 0, 1],
+          "scale": [1, 1, 1]
+        },
+        "UiCanvas": {
+          "document": "f28b80527c1b8b1d",
+          "sortOrder": 0,
+          "scaleMode": "ReferenceResolution",
+          "referenceResolution": [1920, 1080],
+          "match": 0.5,
+          "visible": true,
+          "modal": false
+        }
+      },
+      "scripts": [
+        {
+          "RunTimer": {
+            "player": "566addcb9b4e5d58",
+            "label": "Hud/Time"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b5c3cadb030b4292",
+      "name": "Level Menu",
+      "children": [],
+      "components": {
+        "Transform": {
+          "location": [0, 0, 0],
+          "rotation": [0, 0, 0, 1],
+          "scale": [1, 1, 1]
+        },
+        "UiCanvas": {
+          "document": "9f87bc63c488d554",
+          "sortOrder": 1,
+          "scaleMode": "ReferenceResolution",
+          "referenceResolution": [1920, 1080],
+          "match": 0.5,
+          "visible": false,
+          "modal": true
+        }
+      },
+      "scripts": [
+        {
+          "LevelMenu": {
+            "action": "Pause",
+            "menu": "b8a327ceb059b2a4",
+            "resume": "Menu/Items/Resume",
+            "restart": "Menu/Items/Restart",
+            "quitToMenu": "Menu/Items/QuitToMenu"
+          }
+        }
+      ]
+    }
+  ]
+}

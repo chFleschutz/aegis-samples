@@ -1,0 +1,64 @@
+{
+  "type": "UiDocument",
+  "id": "f28b80527c1b8b1d",
+  "version": 1,
+  "types": {
+    "Control": 1,
+    "Label": 1
+  },
+  "root": {
+    "id": "da18e6a8095839a8",
+    "name": "Root",
+    "type": "Control",
+    "fields": {
+      "anchorRight": 1,
+      "anchorBottom": 1,
+      "mouseFilter": "Ignore",
+      "theme": "237d0449e0ae1aa6"
+    },
+    "children": [
+      {
+        "id": "c7b0c40239e87c93",
+        "name": "Hud",
+        "type": "Control",
+        "fields": {
+          "anchorRight": 1,
+          "anchorBottom": 1,
+          "offsetLeft": 48,
+          "offsetTop": 40,
+          "offsetRight": -48,
+          "offsetBottom": -40
+        },
+        "children": [
+          {
+            "id": "1eef001637b5026a",
+            "name": "Time",
+            "type": "Label",
+            "fields": {
+              "offsetRight": 640,
+              "offsetBottom": 80,
+              "text": "Time",
+              "fontSize": 64
+            }
+          },
+          {
+            "id": "9dabe289d3271e37",
+            "name": "Hint",
+            "type": "Label",
+            "fields": {
+              "anchorLeft": 1,
+              "anchorTop": 1,
+              "anchorRight": 1,
+              "anchorBottom": 1,
+              "offsetLeft": -860,
+              "offsetTop": -56,
+              "text": "WASD to walk to the goal, Esc for the menu",
+              "horizontalTextAlign": "End",
+              "verticalTextAlign": "Bottom"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "type": "UiDocument",
+  "id": "6273cf9a8aca18f9",
+  "version": 1,
+  "types": {
+    "Box": 1,
+    "Button": 1,
+    "CheckBox": 1,
+    "Column": 1,
+    "Control": 1,
+    "Label": 1
+  },
+  "root": {
+    "id": "242d26cab4d1aee6",
+    "name": "Root",
+    "type": "Control",
+    "fields": {
+      "anchorRight": 1,
+      "anchorBottom": 1,
+      "mouseFilter": "Ignore",
+      "theme": "237d0449e0ae1aa6"
+    },
+    "children": [
+      {
+        "id": "ffca632f5579280c",
+        "name": "Menu",
+        "type": "Box",
+        "fields": {
+          "anchorTop": 0.5,
+          "anchorBottom": 0.5,
+          "offsetLeft": 96,
+          "offsetTop": -404,
+          "offsetRight": 856,
+          "offsetBottom": 404,
+          "mouseFilter": "Stop"
+        },
+        "children": [
+          {
+            "id": "f35675ceb6b6c60d",
+            "name": "Items",
+            "type": "Column",
+            "fields": {
+              "anchorRight": 1,
+              "anchorBottom": 1,
+              "offsetLeft": 56,
+              "offsetTop": 40,
+              "offsetRight": -56,
+              "offsetBottom": -40,
+              "separation": 20
+            },
+            "children": [
+              {
+                "id": "33298fb53eb19b07",
+                "name": "Title",
+                "type": "Label",
+                "fields": {
+                  "themeVariation": "TitleLabel",
+                  "text": "Time Trial",
+                  "horizontalTextAlign": "Center"
+                }
+              },
+              {
+                "id": "080ef99d0443e739",
+                "name": "Play",
+                "type": "Button",
+                "fields": {
+                  "customMinimumSize": [0, 80],
+                  "text": "Play"
+                }
+              },
+              {
+                "id": "dba323b6a7e8163f",
+                "name": "LastRun",
+                "type": "Label",
+                "fields": {
+                  "text": "Last run:"
+                }
+              },
+              {
+                "id": "242f0ca02345c54a",
+                "name": "Best",
+                "type": "Label",
+                "fields": {
+                  "text": "Best:"
+                }
+              },
+              {
+                "id": "162df056dbf2c719",
+                "name": "Fullscreen",
+                "type": "CheckBox",
+                "fields": {
+                  "customMinimumSize": [0, 56],
+                  "text": "Fullscreen"
+                }
+              },
+              {
+                "id": "9926f702cd452540",
+                "name": "VSync",
+                "type": "CheckBox",
+                "fields": {
+                  "customMinimumSize": [0, 56],
+                  "text": "VSync"
+                }
+              },
+              {
+                "id": "be0b584729861222",
+                "name": "Inputs",
+                "type": "Label",
+                "fields": {
+                  "text": "Jump:"
+                }
+              },
+              {
+                "id": "ff7ba3214b4325d8",
+                "name": "Rebind",
+                "type": "Button",
+                "fields": {
+                  "customMinimumSize": [0, 80],
+                  "text": "Rebind Jump"
+                }
+              },
+              {
+                "id": "5ba6dd0b1c3cf65c",
+                "name": "Quit",
+                "type": "Button",
+                "fields": {
+                  "customMinimumSize": [0, 80],
+                  "text": "Quit"
+                }
+              }
+            ]
+          },
+          {
+            "id": "047a3abc85c7dc51",
+            "name": "Prompt",
+            "type": "Label",
+            "fields": {
+              "anchorRight": 1,
+              "anchorBottom": 1,
+              "offsetLeft": 56,
+              "offsetTop": 40,
+              "offsetRight": -56,
+              "offsetBottom": -40,
+              "visible": false,
+              "text": "Press the key or button for Jump\nEsc keeps the one it has",
+              "horizontalTextAlign": "Center",
+              "verticalTextAlign": "Center"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

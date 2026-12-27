@@ -1,6 +1,6 @@
 // The Examples project's settings (aegis.project_file): its name, version and icon (the window's title and icon, and on
-// Windows Examples.exe's icon and version), the input map the gameplay, movement and audio scenes' scripts read (Pause gives
-// the movement scene's cursor back and opens the other two's pause menu), and its collision layers: the gameplay scene's
+// Windows Examples.exe's icon and version), the input map the gameplay, movement, audio and flow scenes' scripts read (Pause gives
+// the movement scene's cursor back and opens the others' pause menu), and its collision layers: the gameplay scene's
 // Ball passes through its Ghost.
 {
   "name": "Aegis Examples",
