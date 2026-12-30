@@ -1,0 +1,40 @@
+{
+  "type": "Scene",
+  "id": "3874f073bc9f41fb",
+  "version": 1,
+  "types": {
+    "Billboard": 1,
+    "Expire": 1,
+    "Transform": 1
+  },
+  "entities": [
+    {
+      "id": "a03b0fe1556b0739",
+      "name": "Tracer",
+      "children": [],
+      "components": {
+        "Billboard": {
+          "texture": "dd25a0c7a5a4a9dc",
+          "color": [1, 0.8, 0.5, 1],
+          "intensity": 8,
+          "size": [0.05, 1],
+          "facing": "Axis",
+          "blend": "Additive"
+        },
+        "Transform": {
+          "location": [0, 0, 0],
+          "rotation": [0, 0, 0, 1],
+          "scale": [1, 1, 1]
+        }
+      },
+      "scripts": [
+        {
+          "Expire": {
+            "seconds": 0.12,
+            "fade": 0.12
+          }
+        }
+      ]
+    }
+  ]
+}

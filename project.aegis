@@ -1,7 +1,7 @@
 // The Examples project's settings (aegis.project_file): its name, version and icon (the window's title and icon, and on
-// Windows Examples.exe's icon and version), the input map the gameplay, movement, audio and flow scenes' scripts read (Pause gives
-// the movement scene's cursor back and opens the others' pause menu), and its collision layers: the gameplay scene's
-// Ball passes through its Ghost.
+// Windows Examples.exe's icon and version), the input map the gameplay, movement, audio, flow and firing range scenes'
+// scripts read (Pause gives the movement scene's cursor back and opens the others' pause menu), and its collision layers:
+// the gameplay scene's Ball passes through its Ghost.
 {
   "name": "Aegis Examples",
   "version": "0.1.0",
@@ -9,6 +9,7 @@
   "input": {
     "actions": {
       "Crouch": ["LeftControl", "C", "GamepadB"],
+      "Fire": ["MouseLeft", "F"],
       "Jump": ["Space", "GamepadA"],
       "Music": ["M"],
       "Pause": ["Escape"],

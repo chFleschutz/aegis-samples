@@ -1,0 +1,14 @@
+{
+  "type": "Material",
+  "id": "2f64939513217ad3",
+  "version": 1,
+  "template": "d569ac68e5f612cb",
+  "alphaMode": "additive",
+  "parameters": {
+    "albedo": [0, 0, 0],
+    "emissive": [0.05, 0.35, 1],
+    "emissiveStrength": 1,
+    "alpha": 0.5,
+    "roughness": 1
+  }
+}

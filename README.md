@@ -16,7 +16,8 @@ reference assets by ID. `.aegis/` holds the local cache and is never committed.
 - `content/scenes/` - the examples' scenes; stress scenes in `stress/`, `aegis-test`'s in `tests/`
 - `content/prefabs/` - scenes that scripts spawn
 - `content/sounds/` - short sounds, and the audio scene's two music loops ([below](#music-loops))
-- `project.aegis` - the project file: the input map the gameplay, movement, audio and flow scenes' scripts read
+- `project.aegis` - the project file: the input map the gameplay, movement, audio, flow and firing range
+  scenes' scripts read
 - `screenshots/` - the models' screenshots, linked from their READMEs
 
 ## Music loops
@@ -30,6 +31,15 @@ the end is added to the start, so the loop has no seam. Their sidecars mark them
   1/4), with each chord's notes an octave higher in quarter notes above them.
 - `music_b.wav`, bright and quick: D, A, Bm and G in eighth notes over a bass note on each beat (the
   fundamental, a third harmonic at 1/9 and a fifth at 1/25).
+
+## Effect textures
+
+The firing range (`content/scenes/firing_range.scene`) and the prefabs its weapon spawns use textures drawn for this
+project, not third-party images: `muzzle_flash.png`, `spark.png`, `smoke.png` (a 2×2 flipbook), `tracer.png`,
+`bullet_hole.png` and `bullet_hole_normal.png` in `content/materials/textures/`. The script beside them draws them again,
+the same each time (Python with NumPy and Pillow):
+
+    python content/materials/textures/make_effect_textures.py
 
 ## Credits
 

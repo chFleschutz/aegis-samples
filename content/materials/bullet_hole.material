@@ -1,0 +1,11 @@
+{
+  "type": "Material",
+  "id": "1bc62cba847092d9",
+  "version": 1,
+  "template": "d569ac68e5f612cb",
+  "parameters": {
+    "albedoMap": "5d51412e18fda697",
+    "normalMap": "0e9a065f4937a6ce",
+    "roughness": 0.9
+  }
+}

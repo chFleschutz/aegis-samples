@@ -1,0 +1,125 @@
+{
+  "type": "Scene",
+  "id": "794c3ebbe6023b77",
+  "version": 1,
+  "types": {
+    "Decal": 1,
+    "DynamicTag": 1,
+    "Expire": 1,
+    "ParticleEmitter": 1,
+    "Transform": 1
+  },
+  "entities": [
+    {
+      "id": "03e24f7092462d5f",
+      "name": "Impact",
+      "children": ["9fb09bea25cfa3bb", "b73b64eee1d71ec8", "7d928db3f85af402"],
+      "components": {
+        "DynamicTag": {},
+        "Transform": {
+          "location": [0, 0, 0],
+          "rotation": [0, 0, 0, 1],
+          "scale": [1, 1, 1]
+        }
+      },
+      "scripts": [
+        {
+          "Expire": {
+            "seconds": 8,
+            "fade": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "9fb09bea25cfa3bb",
+      "name": "Bullet Hole",
+      "children": [],
+      "components": {
+        "Decal": {
+          "material": "1bc62cba847092d9",
+          "opacity": 1,
+          "angleFade": 1.0471976,
+          "order": 0
+        },
+        "DynamicTag": {},
+        "Transform": {
+          "location": [0, 0, 0],
+          "rotation": [0, 0, 0, 1],
+          "scale": [0.3, 0.1, 0.3]
+        }
+      }
+    },
+    {
+      "id": "b73b64eee1d71ec8",
+      "name": "Sparks",
+      "children": [],
+      "components": {
+        "DynamicTag": {},
+        "ParticleEmitter": {
+          "rate": 0,
+          "burst": 28,
+          "loop": false,
+          "duration": 0.1,
+          "maxParticles": 28,
+          "lifetime": 0.35,
+          "lifetimeVariation": 0.5,
+          "speed": 4,
+          "speedVariation": 0.7,
+          "coneAngle": 1.0471976,
+          "acceleration": [0, 0, -9.81],
+          "drag": 1.5,
+          "texture": "717cd5abd6d98b1b",
+          "blend": "Additive",
+          "startColor": [1, 0.8, 0.5, 1],
+          "endColor": [1, 0.3, 0.05, 0],
+          "intensity": 10,
+          "startSize": 0.025,
+          "endSize": 0.01,
+          "stretch": 0.03
+        },
+        "Transform": {
+          "location": [0, 0, 0],
+          "rotation": [0, 0, 1, 0],
+          "scale": [1, 1, 1]
+        }
+      }
+    },
+    {
+      "id": "7d928db3f85af402",
+      "name": "Smoke",
+      "children": [],
+      "components": {
+        "DynamicTag": {},
+        "ParticleEmitter": {
+          "rate": 0,
+          "burst": 5,
+          "loop": false,
+          "duration": 0.1,
+          "maxParticles": 5,
+          "lifetime": 1.1,
+          "lifetimeVariation": 0.3,
+          "speed": 0.7,
+          "speedVariation": 0.5,
+          "coneAngle": 0.7853982,
+          "acceleration": [0, 0, 0.4],
+          "drag": 1.5,
+          "texture": "97095d2d34e84f0a",
+          "blend": "Alpha",
+          "startColor": [0.6, 0.58, 0.55, 0.5],
+          "endColor": [0.6, 0.58, 0.55, 0],
+          "intensity": 1,
+          "startSize": 0.15,
+          "endSize": 0.6,
+          "flipbookColumns": 2,
+          "flipbookRows": 2
+        },
+        "Transform": {
+          "location": [0, 0, 0],
+          "rotation": [0, 0, 1, 0],
+          "scale": [1, 1, 1]
+        }
+      }
+    }
+  ]
+}
