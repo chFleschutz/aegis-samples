@@ -41,6 +41,15 @@ the same each time (Python with NumPy and Pillow):
 
     python content/materials/textures/make_effect_textures.py
 
+## Embedded texture
+
+`content/models/embedded_texture/EmbeddedTexture.glb` is a quad made for this project whose texture is inside the file,
+for the editor's texture editor; no scene uses it. The 64×64 image fades from transparent at the left to opaque at the
+right and has a color in each corner. The script beside it writes it again, the same each time (Python with NumPy and
+Pillow):
+
+    python content/models/embedded_texture/make_embedded_texture.py
+
 ## Credits
 
 - [Box Animated](content/models/box_animated/README.md) - Cesium, CC BY 4.0
