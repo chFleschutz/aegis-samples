@@ -1,0 +1,12 @@
+{
+  "type": "Material",
+  "id": "e84b16f9a2d7350c",
+  "version": 1,
+  "template": "d569ac68e5f612cb",
+  "parameters": {
+    "albedo": [0.05, 0.01, 0.005],
+    "emissive": [1.0, 0.28, 0.05],
+    "emissiveStrength": 12,
+    "roughness": 0.9
+  }
+}

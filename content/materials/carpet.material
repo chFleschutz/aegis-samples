@@ -1,0 +1,10 @@
+{
+  "type": "Material",
+  "id": "c3a7d15e80b2946f",
+  "version": 1,
+  "template": "d569ac68e5f612cb",
+  "parameters": {
+    "albedo": [0.11, 0.006, 0.01],
+    "roughness": 0.95
+  }
+}
