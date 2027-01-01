@@ -1738,6 +1738,7 @@
     ],
     "skins": [
         {
+            "name": "Fox",
             "inverseBindMatrices": 4,
             "joints": [
                 2,

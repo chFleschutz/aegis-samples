@@ -16,7 +16,7 @@
     "Entity/fox": "fd76071e460caa56",
     "Entity/root": "d2f43ff175dd8c88",
     "Material/fox_material": "ffa60e814daf9a34",
-    "Skeleton/#0": {
+    "Skeleton/Fox": {
       "id": "35e129819b99264f",
       "sockets": [
         {
