@@ -6935,6 +6935,7 @@
   ],
   "materials": [
     {
+      "name": "leaf",
       "alphaMode": "MASK",
       "alphaCutoff": 0.5,
       "doubleSided": true,
@@ -6957,6 +6958,7 @@
       }
     },
     {
+      "name": "vase_round",
       "pbrMetallicRoughness": {
         "baseColorFactor": [
           0.5879999995231628,
@@ -6976,6 +6978,7 @@
       }
     },
     {
+      "name": "white",
       "pbrMetallicRoughness": {
         "baseColorFactor": [
           0.5879999995231628,
@@ -6990,6 +6993,7 @@
       }
     },
     {
+      "name": "flowers",
       "alphaMode": "MASK",
       "alphaCutoff": 0.5,
       "doubleSided": true,
@@ -7012,6 +7016,7 @@
       }
     },
     {
+      "name": "shield",
       "pbrMetallicRoughness": {
         "baseColorFactor": [
           0.5879999995231628,
@@ -7031,6 +7036,7 @@
       }
     },
     {
+      "name": "bricks",
       "pbrMetallicRoughness": {
         "baseColorFactor": [
           0.5879999995231628,
@@ -7050,6 +7056,7 @@
       }
     },
     {
+      "name": "arch",
       "pbrMetallicRoughness": {
         "baseColorFactor": [
           0.5879999995231628,
@@ -7069,6 +7076,7 @@
       }
     },
     {
+      "name": "ceiling",
       "pbrMetallicRoughness": {
         "baseColorFactor": [
           0.5879999995231628,
@@ -7088,6 +7096,7 @@
       }
     },
     {
+      "name": "column_a",
       "pbrMetallicRoughness": {
         "baseColorFactor": [
           0.5879999995231628,
@@ -7107,6 +7116,7 @@
       }
     },
     {
+      "name": "floor",
       "pbrMetallicRoughness": {
         "baseColorFactor": [
           0.5879999995231628,
@@ -7126,6 +7136,7 @@
       }
     },
     {
+      "name": "column_c",
       "pbrMetallicRoughness": {
         "baseColorFactor": [
           0.5879999995231628,
@@ -7145,6 +7156,7 @@
       }
     },
     {
+      "name": "details",
       "pbrMetallicRoughness": {
         "baseColorFactor": [
           0.5879999995231628,
@@ -7164,6 +7176,7 @@
       }
     },
     {
+      "name": "column_b",
       "pbrMetallicRoughness": {
         "baseColorFactor": [
           0.5879999995231628,
@@ -7183,6 +7196,7 @@
       }
     },
     {
+      "name": "flagpole",
       "pbrMetallicRoughness": {
         "baseColorFactor": [
           0.5879999995231628,
@@ -7202,6 +7216,7 @@
       }
     },
     {
+      "name": "banner_green",
       "pbrMetallicRoughness": {
         "baseColorFactor": [
           0.5879999995231628,
@@ -7221,6 +7236,7 @@
       }
     },
     {
+      "name": "banner_blue",
       "pbrMetallicRoughness": {
         "baseColorFactor": [
           0.5879999995231628,
@@ -7240,6 +7256,7 @@
       }
     },
     {
+      "name": "banner_red",
       "pbrMetallicRoughness": {
         "baseColorFactor": [
           0.5879999995231628,
@@ -7259,6 +7276,7 @@
       }
     },
     {
+      "name": "curtain_blue",
       "pbrMetallicRoughness": {
         "baseColorFactor": [
           0.5879999995231628,
@@ -7278,6 +7296,7 @@
       }
     },
     {
+      "name": "curtain_red",
       "pbrMetallicRoughness": {
         "baseColorFactor": [
           0.5879999995231628,
@@ -7297,6 +7316,7 @@
       }
     },
     {
+      "name": "curtain_green",
       "pbrMetallicRoughness": {
         "baseColorFactor": [
           0.5879999995231628,
@@ -7316,6 +7336,7 @@
       }
     },
     {
+      "name": "chain",
       "alphaMode": "MASK",
       "alphaCutoff": 0.5,
       "doubleSided": true,
@@ -7338,6 +7359,7 @@
       }
     },
     {
+      "name": "vase_hanging",
       "pbrMetallicRoughness": {
         "baseColorFactor": [
           0.5879999995231628,
@@ -7357,6 +7379,7 @@
       }
     },
     {
+      "name": "vase",
       "pbrMetallicRoughness": {
         "baseColorFactor": [
           0.5879999995231628,
@@ -7376,6 +7399,7 @@
       }
     },
     {
+      "name": "lion",
       "pbrMetallicRoughness": {
         "baseColorFactor": [
           0.5879999995231628,
@@ -7395,6 +7419,7 @@
       }
     },
     {
+      "name": "roof",
       "pbrMetallicRoughness": {
         "baseColorFactor": [
           0.5879999995231628,
@@ -7416,6 +7441,7 @@
   ],
   "meshes": [
     {
+      "name": "Sponza",
       "primitives": [
         {
           "attributes": {
