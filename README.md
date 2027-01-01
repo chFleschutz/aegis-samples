@@ -16,8 +16,8 @@ reference assets by ID. `.aegis/` holds the local cache and is never committed.
 - `content/scenes/` - the examples' scenes; stress scenes in `stress/`, `aegis-test`'s in `tests/`
 - `content/prefabs/` - scenes that scripts spawn
 - `content/sounds/` - short sounds, and the audio scene's two music loops ([below](#music-loops))
-- `project.aegis` - the project file: the input map the gameplay, movement, audio, flow and firing range
-  scenes' scripts read
+- `project.aegis` - the project file: the input map the gameplay, movement, audio, flow, firing range
+  and locomotion scenes' scripts read
 - `screenshots/` - the models' screenshots, linked from their READMEs
 
 ## Music loops
@@ -40,6 +40,20 @@ project, not third-party images: `muzzle_flash.png`, `spark.png`, `smoke.png` (a
 the same each time (Python with NumPy and Pillow):
 
     python content/materials/textures/make_effect_textures.py
+
+## Locomotion scene
+
+`content/scenes/locomotion.scene` plays the Fox with a sound and a ground made for this project, not third-party files.
+The script beside each writes it again, the same each time (Python with NumPy, and Pillow for the texture):
+
+    python content/sounds/make_footstep.py
+    python content/materials/textures/make_ground_texture.py
+
+- `content/sounds/footstep.wav`: one soft step on dirt.
+- `content/materials/textures/ground_tiles.png`: tiles that show how far a foot slides.
+
+The footsteps come from the markers in `content/models/fox/Fox.gltf.meta`, at the times the feet land in the clips `Walk`
+and `Run`.
 
 ## Embedded texture
 

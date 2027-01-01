@@ -1,0 +1,342 @@
+{
+  "type": "Scene",
+  "id": "aa8c79606d4951eb",
+  "version": 1,
+  "types": {
+    "AmbientLight": 1,
+    "AnimationLayer": 1,
+    "Animator": 1,
+    "Camera": 1,
+    "DirectionalLight": 1,
+    "DynamicTag": 1,
+    "JointAttachment": 1,
+    "MainCamera": 1,
+    "MeshRenderer": 1,
+    "ParticleEmitter": 1,
+    "Runner": 1,
+    "SceneInstance": 1,
+    "Sky": 1,
+    "Transform": 1
+  },
+  "entities": [
+    {
+      "id": "87aa5f5d2c66c792",
+      "name": "Runner",
+      "children": ["597bd8f67fdf37b1", "5451662dcb69f119", "f6f746e5671c5353", "1d2aff0554e5b00c", "cf3f2bd65c895965"],
+      "components": {
+        "AnimationLayer": {
+          "clip": "59baf6d8f9d098b3",
+          "joint": "b_Neck_04",
+          "speed": 1,
+          "loop": false,
+          "playOnBegin": false,
+          "weight": 1,
+          "fadeIn": 0.4,
+          "fadeOut": 0.4
+        },
+        "Animator": {
+          "clip": "59baf6d8f9d098b3",
+          "speed": 1,
+          "loop": true,
+          "playOnBegin": true
+        },
+        "DynamicTag": {},
+        "Transform": {
+          "location": [0, 0, 0],
+          "rotation": [0, 0, 0, 1],
+          "scale": [1, 1, 1]
+        }
+      },
+      "scripts": [
+        {
+          "Runner": {
+            "stand": "59baf6d8f9d098b3",
+            "walk": "13f8e274af63faeb",
+            "run": "b529faafe250a26b",
+            "footstep": "80cbd3b4d5feda25",
+            "camera": "d3addaa5c247075b",
+            "walkSpeed": 1.4,
+            "runSpeed": 3.5,
+            "acceleration": 6,
+            "turnSpeed": 6,
+            "fadeSeconds": 0.25,
+            "dust": 8
+          }
+        }
+      ]
+    },
+    {
+      "id": "597bd8f67fdf37b1",
+      "name": "Fox",
+      "children": [],
+      "components": {
+        "SceneInstance": {
+          "scene": "6266418f409a3a1d"
+        },
+        "Transform": {
+          "location": [0, 0, 0],
+          "rotation": [0, 0, 1, 0],
+          "scale": [0.01, 0.01, 0.01]
+        }
+      }
+    },
+    {
+      "id": "5451662dcb69f119",
+      "name": "FrontLeft",
+      "children": [],
+      "components": {
+        "DynamicTag": {},
+        "JointAttachment": {
+          "joint": "b_LeftHand_011",
+          "socket": "",
+          "translation": [2.5, -6.5, 0],
+          "rotation": [0, 0, 0, 1],
+          "scale": [1, 1, 1]
+        },
+        "ParticleEmitter": {
+          "rate": 0,
+          "burst": 0,
+          "loop": false,
+          "playOnBegin": false,
+          "maxParticles": 32,
+          "lifetime": 0.6,
+          "lifetimeVariation": 0.3,
+          "speed": 0.45,
+          "speedVariation": 0.5,
+          "coneAngle": 1.3089969,
+          "radius": 0.03,
+          "acceleration": [0, 0, 0.1],
+          "drag": 3,
+          "texture": "97095d2d34e84f0a",
+          "blend": "Alpha",
+          "startColor": [0.58, 0.5, 0.39, 0.8],
+          "endColor": [0.58, 0.5, 0.39, 0],
+          "intensity": 1,
+          "startSize": 0.08,
+          "endSize": 0.26,
+          "flipbookColumns": 2,
+          "flipbookRows": 2
+        },
+        "Transform": {
+          "location": [0, 0, 0],
+          "rotation": [0, 0, 0, 1],
+          "scale": [1, 1, 1]
+        }
+      }
+    },
+    {
+      "id": "f6f746e5671c5353",
+      "name": "FrontRight",
+      "children": [],
+      "components": {
+        "DynamicTag": {},
+        "JointAttachment": {
+          "joint": "b_RightHand_08",
+          "socket": "",
+          "translation": [2.5, -6.5, 0],
+          "rotation": [0, 0, 0, 1],
+          "scale": [1, 1, 1]
+        },
+        "ParticleEmitter": {
+          "rate": 0,
+          "burst": 0,
+          "loop": false,
+          "playOnBegin": false,
+          "maxParticles": 32,
+          "lifetime": 0.6,
+          "lifetimeVariation": 0.3,
+          "speed": 0.45,
+          "speedVariation": 0.5,
+          "coneAngle": 1.3089969,
+          "radius": 0.03,
+          "acceleration": [0, 0, 0.1],
+          "drag": 3,
+          "texture": "97095d2d34e84f0a",
+          "blend": "Alpha",
+          "startColor": [0.58, 0.5, 0.39, 0.8],
+          "endColor": [0.58, 0.5, 0.39, 0],
+          "intensity": 1,
+          "startSize": 0.08,
+          "endSize": 0.26,
+          "flipbookColumns": 2,
+          "flipbookRows": 2
+        },
+        "Transform": {
+          "location": [0, 0, 0],
+          "rotation": [0, 0, 0, 1],
+          "scale": [1, 1, 1]
+        }
+      }
+    },
+    {
+      "id": "1d2aff0554e5b00c",
+      "name": "RearLeft",
+      "children": [],
+      "components": {
+        "DynamicTag": {},
+        "JointAttachment": {
+          "joint": "b_LeftFoot02_018",
+          "socket": "",
+          "translation": [0, -1.5, 0],
+          "rotation": [0, 0, 0, 1],
+          "scale": [1, 1, 1]
+        },
+        "ParticleEmitter": {
+          "rate": 0,
+          "burst": 0,
+          "loop": false,
+          "playOnBegin": false,
+          "maxParticles": 32,
+          "lifetime": 0.6,
+          "lifetimeVariation": 0.3,
+          "speed": 0.45,
+          "speedVariation": 0.5,
+          "coneAngle": 1.3089969,
+          "radius": 0.03,
+          "acceleration": [0, 0, 0.1],
+          "drag": 3,
+          "texture": "97095d2d34e84f0a",
+          "blend": "Alpha",
+          "startColor": [0.58, 0.5, 0.39, 0.8],
+          "endColor": [0.58, 0.5, 0.39, 0],
+          "intensity": 1,
+          "startSize": 0.08,
+          "endSize": 0.26,
+          "flipbookColumns": 2,
+          "flipbookRows": 2
+        },
+        "Transform": {
+          "location": [0, 0, 0],
+          "rotation": [0, 0, 0, 1],
+          "scale": [1, 1, 1]
+        }
+      }
+    },
+    {
+      "id": "cf3f2bd65c895965",
+      "name": "RearRight",
+      "children": [],
+      "components": {
+        "DynamicTag": {},
+        "JointAttachment": {
+          "joint": "b_RightFoot02_022",
+          "socket": "",
+          "translation": [0, -1.5, 0],
+          "rotation": [0, 0, 0, 1],
+          "scale": [1, 1, 1]
+        },
+        "ParticleEmitter": {
+          "rate": 0,
+          "burst": 0,
+          "loop": false,
+          "playOnBegin": false,
+          "maxParticles": 32,
+          "lifetime": 0.6,
+          "lifetimeVariation": 0.3,
+          "speed": 0.45,
+          "speedVariation": 0.5,
+          "coneAngle": 1.3089969,
+          "radius": 0.03,
+          "acceleration": [0, 0, 0.1],
+          "drag": 3,
+          "texture": "97095d2d34e84f0a",
+          "blend": "Alpha",
+          "startColor": [0.58, 0.5, 0.39, 0.8],
+          "endColor": [0.58, 0.5, 0.39, 0],
+          "intensity": 1,
+          "startSize": 0.08,
+          "endSize": 0.26,
+          "flipbookColumns": 2,
+          "flipbookRows": 2
+        },
+        "Transform": {
+          "location": [0, 0, 0],
+          "rotation": [0, 0, 0, 1],
+          "scale": [1, 1, 1]
+        }
+      }
+    },
+    {
+      "id": "ec0a64e9087dd959",
+      "name": "Ground",
+      "children": [],
+      "components": {
+        "MeshRenderer": {
+          "mesh": "b78e76b4e631a8af",
+          "material": "c7ca297277ed55e3"
+        },
+        "Transform": {
+          "location": [0, 0, 0],
+          "rotation": [0, 0, 0, 1],
+          "scale": [4.8, 4.8, 1]
+        }
+      }
+    },
+    {
+      "id": "d3addaa5c247075b",
+      "name": "Main Camera",
+      "children": [],
+      "components": {
+        "Camera": {
+          "fov": 0.7853982,
+          "near": 0.1,
+          "far": 1000
+        },
+        "DynamicTag": {},
+        "MainCamera": {},
+        "Transform": {
+          "location": [0, -3.6, 1.7],
+          "rotation": [-0.1564345, 0, 0, 0.9876883],
+          "scale": [1, 1, 1]
+        }
+      }
+    },
+    {
+      "id": "c5866dfcd2e60af1",
+      "name": "Directional Light",
+      "children": [],
+      "components": {
+        "DirectionalLight": {
+          "color": [1, 1, 1],
+          "intensity": 1
+        },
+        "Transform": {
+          "location": [0, 0, 0],
+          "rotation": [-0.19134173, 0.46193975, 0.8001031, -0.3314136],
+          "scale": [1, 1, 1]
+        }
+      }
+    },
+    {
+      "id": "c209ce850941ecef",
+      "name": "Ambient Light",
+      "children": [],
+      "components": {
+        "AmbientLight": {
+          "color": [1, 1, 1],
+          "intensity": 0.3
+        },
+        "Transform": {
+          "location": [0, 0, 0],
+          "rotation": [0, 0, 0, 1],
+          "scale": [1, 1, 1]
+        }
+      }
+    },
+    {
+      "id": "58d59f07be4bf7db",
+      "name": "Skybox",
+      "children": [],
+      "components": {
+        "Sky": {
+          "environment": "09e80a13cdf16414"
+        },
+        "Transform": {
+          "location": [0, 0, 0],
+          "rotation": [0, 0, 0, 1],
+          "scale": [1, 1, 1]
+        }
+      }
+    }
+  ]
+}

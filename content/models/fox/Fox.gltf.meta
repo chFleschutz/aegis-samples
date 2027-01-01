@@ -9,9 +9,49 @@
     "strictNames": false
   },
   "subAssets": {
-    "AnimationClip/Run": "b529faafe250a26b",
+    "AnimationClip/Run": {
+      "id": "b529faafe250a26b",
+      "markers": [
+        {
+          "name": "RearLeft",
+          "time": 0.012
+        },
+        {
+          "name": "RearRight",
+          "time": 0.121
+        },
+        {
+          "name": "FrontRight",
+          "time": 0.471
+        },
+        {
+          "name": "FrontLeft",
+          "time": 0.579
+        }
+      ]
+    },
     "AnimationClip/Survey": "59baf6d8f9d098b3",
-    "AnimationClip/Walk": "13f8e274af63faeb",
+    "AnimationClip/Walk": {
+      "id": "13f8e274af63faeb",
+      "markers": [
+        {
+          "name": "FrontLeft",
+          "time": 0.052
+        },
+        {
+          "name": "FrontRight",
+          "time": 0.413
+        },
+        {
+          "name": "RearLeft",
+          "time": 0.516
+        },
+        {
+          "name": "RearRight",
+          "time": 0.694
+        }
+      ]
+    },
     "Entity/#root": "6f0cc9506404f56e",
     "Entity/fox": "fd76071e460caa56",
     "Entity/root": "d2f43ff175dd8c88",

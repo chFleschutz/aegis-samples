@@ -1,0 +1,12 @@
+{
+  "id": "80cbd3b4d5feda25",
+  "importer": "audio",
+  "importerVersion": 1,
+  "settings": {
+    "upAxis": "Y",
+    "handedness": "Right",
+    "scale": 1,
+    "strictNames": false
+  },
+  "subAssets": {}
+}
