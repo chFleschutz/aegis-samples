@@ -1,0 +1,446 @@
+{
+  "type": "Scene",
+  "id": "2e91aac32bdcc40d",
+  "version": 1,
+  "types": {
+    "AmbientLight": 1,
+    "Billboard": 1,
+    "Camera": 1,
+    "Collider": 1,
+    "DynamicTag": 1,
+    "MainCamera": 1,
+    "MeshRenderer": 1,
+    "PointLight": 1,
+    "PostProcess": 1,
+    "QuickSave": 1,
+    "RigidBody": 1,
+    "Target": 1,
+    "Transform": 1,
+    "ViewModel": 1,
+    "Weapon": 1
+  },
+  "entities": [
+    {
+      "id": "2f4f2892c02ee9fb",
+      "name": "Main Camera",
+      "children": ["6541f8be286aaa03"],
+      "components": {
+        "Camera": {
+          "fov": 1.0471976,
+          "near": 0.03,
+          "far": 100
+        },
+        "DynamicTag": {},
+        "MainCamera": {},
+        "PostProcess": {
+          "exposure": 0.3,
+          "bloomIntensity": 0
+        },
+        "Transform": {
+          "location": [0, 0, 1.6],
+          "rotation": [0, 0, 0, 1],
+          "scale": [1, 1, 1]
+        }
+      }
+    },
+    {
+      "id": "6541f8be286aaa03",
+      "name": "Weapon",
+      "children": ["792eadd8cc88b765", "cd468425530c6809", "48833f07cb770cce", "cf7a5308f9432670", "939b6c3793c8102e", "7eafba6fc30a4df1"],
+      "components": {
+        "DynamicTag": {},
+        "Transform": {
+          "location": [0.29, 0.42, -0.15],
+          "rotation": [0, 0, 0, 1],
+          "scale": [1, 1, 1]
+        },
+        "ViewModel": {
+          "fov": 0.9599311,
+          "depthScale": 0.3
+        }
+      },
+      "scripts": [
+        {
+          "Weapon": {
+            "action": "Fire",
+            "impact": "794c3ebbe6023b77",
+            "tracer": "3874f073bc9f41fb",
+            "flash": "7eafba6fc30a4df1",
+            "range": 100,
+            "autoFire": 0,
+            "showRays": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "792eadd8cc88b765",
+      "name": "Receiver",
+      "children": [],
+      "components": {
+        "DynamicTag": {},
+        "MeshRenderer": {
+          "mesh": "1f57e55da564f514",
+          "material": "60d74f2e68ca9922"
+        },
+        "Transform": {
+          "location": [0, 0, 0],
+          "rotation": [0, 0, 0, 1],
+          "scale": [0.022, 0.13, 0.032]
+        }
+      }
+    },
+    {
+      "id": "cd468425530c6809",
+      "name": "Barrel",
+      "children": [],
+      "components": {
+        "DynamicTag": {},
+        "MeshRenderer": {
+          "mesh": "1f57e55da564f514",
+          "material": "60d74f2e68ca9922"
+        },
+        "Transform": {
+          "location": [0, 0.24, 0.012],
+          "rotation": [0, 0, 0, 1],
+          "scale": [0.01, 0.12, 0.01]
+        }
+      }
+    },
+    {
+      "id": "48833f07cb770cce",
+      "name": "Magazine",
+      "children": [],
+      "components": {
+        "DynamicTag": {},
+        "MeshRenderer": {
+          "mesh": "1f57e55da564f514",
+          "material": "5cf610380bba503e"
+        },
+        "Transform": {
+          "location": [0, 0.03, -0.08],
+          "rotation": [0.0871557, 0, 0, 0.9961947],
+          "scale": [0.014, 0.024, 0.06]
+        }
+      }
+    },
+    {
+      "id": "cf7a5308f9432670",
+      "name": "Grip",
+      "children": [],
+      "components": {
+        "DynamicTag": {},
+        "MeshRenderer": {
+          "mesh": "1f57e55da564f514",
+          "material": "5cf610380bba503e"
+        },
+        "Transform": {
+          "location": [0, -0.09, -0.065],
+          "rotation": [-0.1736482, 0, 0, 0.9848078],
+          "scale": [0.014, 0.022, 0.045]
+        }
+      }
+    },
+    {
+      "id": "939b6c3793c8102e",
+      "name": "Sight",
+      "children": [],
+      "components": {
+        "DynamicTag": {},
+        "MeshRenderer": {
+          "mesh": "1f57e55da564f514",
+          "material": "5cf610380bba503e"
+        },
+        "Transform": {
+          "location": [0, 0.08, 0.04],
+          "rotation": [0, 0, 0, 1],
+          "scale": [0.004, 0.012, 0.01]
+        }
+      }
+    },
+    {
+      "id": "7eafba6fc30a4df1",
+      "name": "Muzzle Flash",
+      "children": [],
+      "components": {
+        "Billboard": {
+          "texture": "02d2f6dff7264d44",
+          "color": [1, 0.8, 0.5, 1],
+          "intensity": 8,
+          "size": [0.3, 0.3],
+          "facing": "Camera",
+          "blend": "Additive"
+        },
+        "DynamicTag": {},
+        "Transform": {
+          "location": [0, 0.4, 0.012],
+          "rotation": [0, 0, 0, 1],
+          "scale": [1, 1, 1]
+        }
+      }
+    },
+    {
+      "id": "28f7f207323a01c2",
+      "name": "Floor",
+      "children": [],
+      "components": {
+        "Collider": {
+          "shape": "Box",
+          "halfExtents": [1, 1, 1],
+          "radius": 0.5,
+          "halfHeight": 0.5,
+          "offset": [0, 0, 0]
+        },
+        "MeshRenderer": {
+          "mesh": "1f57e55da564f514",
+          "material": "aaf8f137063fc103"
+        },
+        "Transform": {
+          "location": [0, 0, -0.1],
+          "rotation": [0, 0, 0, 1],
+          "scale": [8, 8, 0.1]
+        }
+      }
+    },
+    {
+      "id": "bd009c8854517702",
+      "name": "Back Wall",
+      "children": [],
+      "components": {
+        "Collider": {
+          "shape": "Box",
+          "halfExtents": [1, 1, 1],
+          "radius": 0.5,
+          "halfHeight": 0.5,
+          "offset": [0, 0, 0]
+        },
+        "MeshRenderer": {
+          "mesh": "1f57e55da564f514",
+          "material": "aaf8f137063fc103"
+        },
+        "Transform": {
+          "location": [0, 5.1, 3],
+          "rotation": [0, 0, 0, 1],
+          "scale": [8, 0.1, 3]
+        }
+      }
+    },
+    {
+      "id": "ceb156dd41bcb905",
+      "name": "Target",
+      "children": ["dd0ea4f89e49bff6", "0fc83a579720f53b"],
+      "components": {
+        "Collider": {
+          "shape": "Box",
+          "halfExtents": [0.4, 0.03, 0.4],
+          "radius": 0.5,
+          "halfHeight": 0.5,
+          "offset": [0, 0, 0]
+        },
+        "DynamicTag": {},
+        "RigidBody": {
+          "motionType": "Kinematic",
+          "mass": 1,
+          "friction": 0.5,
+          "restitution": 0,
+          "linearDamping": 0.05,
+          "angularDamping": 0.05,
+          "gravityFactor": 1
+        },
+        "Transform": {
+          "location": [-0.25, 3.6, 1.85],
+          "rotation": [0, 0, 0, 1],
+          "scale": [1, 1, 1]
+        }
+      },
+      "scripts": [
+        {
+          "Target": {
+            "health": 3,
+            "flashSeconds": 0.1,
+            "downSeconds": 2,
+            "swing": [0.5, 0, 0],
+            "swingSeconds": 4
+          }
+        }
+      ]
+    },
+    {
+      "id": "dd0ea4f89e49bff6",
+      "name": "Target Board",
+      "children": [],
+      "components": {
+        "DynamicTag": {},
+        "MeshRenderer": {
+          "mesh": "1f57e55da564f514",
+          "material": "0fe7fe59044875c6"
+        },
+        "Transform": {
+          "location": [0, 0, 0],
+          "rotation": [0, 0, 0, 1],
+          "scale": [0.4, 0.03, 0.4]
+        }
+      }
+    },
+    {
+      "id": "0fc83a579720f53b",
+      "name": "Target Stand",
+      "children": [],
+      "components": {
+        "DynamicTag": {},
+        "MeshRenderer": {
+          "mesh": "1f57e55da564f514",
+          "material": "60d74f2e68ca9922"
+        },
+        "Transform": {
+          "location": [0, 0, -1.125],
+          "rotation": [0, 0, 0, 1],
+          "scale": [0.03, 0.03, 0.725]
+        }
+      }
+    },
+    {
+      "id": "6c0313f5a7fe78c1",
+      "name": "Neighbour",
+      "children": ["508aa225aac78a49", "2028ea6c824e2a8f"],
+      "components": {
+        "Collider": {
+          "shape": "Box",
+          "halfExtents": [0.4, 0.03, 0.4],
+          "radius": 0.5,
+          "halfHeight": 0.5,
+          "offset": [0, 0, 0]
+        },
+        "DynamicTag": {},
+        "RigidBody": {
+          "motionType": "Kinematic",
+          "mass": 1,
+          "friction": 0.5,
+          "restitution": 0,
+          "linearDamping": 0.05,
+          "angularDamping": 0.05,
+          "gravityFactor": 1
+        },
+        "Transform": {
+          "location": [1.6, 3.6, 1.85],
+          "rotation": [0, 0, 0, 1],
+          "scale": [1, 1, 1]
+        }
+      },
+      "scripts": [
+        {
+          "Target": {
+            "health": 3,
+            "flashSeconds": 0.1,
+            "downSeconds": 2,
+            "swing": [0.5, 0, 0],
+            "swingSeconds": 4
+          }
+        }
+      ]
+    },
+    {
+      "id": "508aa225aac78a49",
+      "name": "Neighbour Board",
+      "children": [],
+      "components": {
+        "DynamicTag": {},
+        "MeshRenderer": {
+          "mesh": "1f57e55da564f514",
+          "material": "0fe7fe59044875c6"
+        },
+        "Transform": {
+          "location": [0, 0, 0],
+          "rotation": [0, 0, 0, 1],
+          "scale": [0.4, 0.03, 0.4]
+        }
+      }
+    },
+    {
+      "id": "2028ea6c824e2a8f",
+      "name": "Neighbour Stand",
+      "children": [],
+      "components": {
+        "DynamicTag": {},
+        "MeshRenderer": {
+          "mesh": "1f57e55da564f514",
+          "material": "60d74f2e68ca9922"
+        },
+        "Transform": {
+          "location": [0, 0, -1.125],
+          "rotation": [0, 0, 0, 1],
+          "scale": [0.03, 0.03, 0.725]
+        }
+      }
+    },
+    {
+      "id": "0c3ab67f01a77ed6",
+      "name": "Ambient Light",
+      "children": [],
+      "components": {
+        "AmbientLight": {
+          "color": [1, 1, 1],
+          "intensity": 0.1
+        },
+        "Transform": {
+          "location": [0, 0, 0],
+          "rotation": [0, 0, 0, 1],
+          "scale": [1, 1, 1]
+        }
+      }
+    },
+    {
+      "id": "ce5c9e35104570a0",
+      "name": "Lamp",
+      "children": [],
+      "components": {
+        "PointLight": {
+          "color": [1, 0.85, 0.7],
+          "intensity": 50,
+          "range": 14,
+          "castsShadows": true,
+          "shadowBias": 2
+        },
+        "Transform": {
+          "location": [2, 1, 3.4],
+          "rotation": [0, 0, 0, 1],
+          "scale": [1, 1, 1]
+        }
+      }
+    },
+    {
+      "id": "7a42f599638b7fab",
+      "name": "Fill Light",
+      "children": [],
+      "components": {
+        "PointLight": {
+          "color": [0.75, 0.85, 1],
+          "intensity": 12,
+          "range": 14
+        },
+        "Transform": {
+          "location": [-2.5, 1.5, 3],
+          "rotation": [0, 0, 0, 1],
+          "scale": [1, 1, 1]
+        }
+      }
+    },
+    {
+      "id": "a9ab079e537ed142",
+      "name": "Quick Save",
+      "children": [],
+      "components": {
+        "Transform": {
+          "location": [0, 0, 0],
+          "rotation": [0, 0, 0, 1],
+          "scale": [1, 1, 1]
+        }
+      },
+      "scripts": [
+        {
+          "QuickSave": {}
+        }
+      ]
+    }
+  ]
+}
